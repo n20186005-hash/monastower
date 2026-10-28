@@ -13,15 +13,19 @@ interface Props {
   description: string;
   faqs?: Faq[];
   navLabel?: string;
+  /** Alihkan canonical ke URL lain (path relatif atau absolut) bila halaman ini pelengkap halaman otoritatif. */
+  canonical?: string;
 }
 
-const { title, description, faqs = [], navLabel } = Astro.props;
+const { title, description, faqs = [], navLabel, canonical } = Astro.props;
 const crumbLabel = navLabel ?? title;
 const hasFaqs = faqs.length > 0;
 const pageTitle = withSiteName(title);
 
 const siteUrl = Astro.site?.toString().replace(/\/$/, '');
-const canonicalUrl = siteUrl ? new URL(Astro.url.pathname, `${siteUrl}/`).toString() : undefined;
+const canonicalUrl = canonical
+  ? (canonical.startsWith('http') ? canonical : (siteUrl ? new URL(canonical, `${siteUrl}/`).toString() : undefined))
+  : (siteUrl ? new URL(Astro.url.pathname, `${siteUrl}/`).toString() : undefined);
 const homeUrl = siteUrl ? `${siteUrl}/` : undefined;
 const ogImageUrl = siteUrl ? new URL('/images/monas-hero.jpg', `${siteUrl}/`).toString() : undefined;
 const faqId = canonicalUrl ? `${canonicalUrl}#faq` : '#faq';

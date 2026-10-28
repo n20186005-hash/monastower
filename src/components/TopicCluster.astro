@@ -1,0 +1,25 @@
+---
+import { topics, topicSlugs, TOPIC_GROUP_LABELS, type TopicGroup } from '../data/topics';
+
+const ready = topicSlugs().map((s) => topics[s]);
+const entries = Object.entries(TOPIC_GROUP_LABELS) as [TopicGroup, string][];
+---
+
+<div class="mt-14 space-y-10">
+  {entries.map(([g, label]) => {
+    const items = ready.filter((t) => t.group === g);
+    if (items.length === 0) return null;
+    return (
+      <div>
+        <h3 class="eyebrow text-[var(--red)]">{label}</h3>
+        <div class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {items.map((t) => (
+            <a href={`/${t.slug}/`} class="rounded-2xl border border-[var(--forest)]/10 bg-[var(--paper)] p-5 text-sm font-bold text-[var(--red)] transition hover:shadow-md">
+              {t.navLabel} <span aria-hidden="true">↗</span>
+            </a>
+          ))}
+        </div>
+      </div>
+    );
+  })}
+</div>

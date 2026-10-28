@@ -1,0 +1,23 @@
+---
+import ArticleLayout from '../layouts/ArticleLayout.astro';
+import TopicBody from '../components/TopicBody.astro';
+import { getTopic, topicSlugs } from '../data/topics';
+
+export function getStaticPaths() {
+  return topicSlugs().map((slug) => ({
+    params: { topic: slug },
+    props: { topic: getTopic(slug)! },
+  }));
+}
+
+const { topic } = Astro.props;
+---
+
+<ArticleLayout
+  title={topic.title}
+  description={topic.description}
+  faqs={topic.faqs}
+  navLabel={topic.navLabel}
+>
+  <TopicBody topic={topic} />
+</ArticleLayout>

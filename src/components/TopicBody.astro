@@ -1,0 +1,61 @@
+---
+import { labelForLink } from '../data/topics';
+
+interface Props {
+  topic: import('../data/topics').Topic;
+}
+const { topic } = Astro.props;
+
+const relatedLinks = topic.related.map((slug) => {
+  let href;
+  if (slug.startsWith('/')) {
+    href = slug === '/' ? '/' : (slug.endsWith('/') ? slug : `${slug}/`);
+  } else {
+    href = `/${slug}/`;
+  }
+  return { href, label: labelForLink(slug) };
+});
+---
+
+<p class="eyebrow text-[var(--red)]">{topic.navLabel}</p>
+<h1 class="mt-4 font-display text-4xl leading-[1.05] sm:text-5xl">{topic.h1}</h1>
+<p class="mt-6 text-lg leading-8 text-[var(--muted)]">{topic.lead}</p>
+{topic.updated && (
+  <p class="mt-3 text-xs uppercase tracking-[.18em] text-[var(--red)]">Diperbarui {topic.updated}</p>
+)}
+
+{topic.sections.map((section) => (
+  <section class="mt-14">
+    <h2 class="font-display text-3xl">{section.heading}</h2>
+    {section.paragraphs && section.paragraphs.map((p) => (
+      <p class="mt-4 text-sm leading-7 text-[var(--muted)]">{p}</p>
+    ))}
+    {section.bullets && (
+      <ul class="mt-5 space-y-3 text-sm leading-7 text-[var(--muted)]">
+        {section.bullets.map((b) => (
+          <li class="flex gap-3"><span class="font-black text-[var(--red)]">•</span><span set:html={b}></span></li>
+        ))}
+      </ul>
+    )}
+    {section.callout && (
+      <div class="mt-6 rounded-2xl border border-[var(--forest)]/10 bg-[var(--paper)] p-6 text-xs leading-6 text-[var(--muted)]">
+        <strong class="text-[var(--forest)]">Catatan:</strong> {section.callout}
+      </div>
+    )}
+  </section>
+))}
+
+{relatedLinks.length > 0 && (
+  <section class="mt-16 border-t border-[var(--forest)]/10 pt-10">
+    <h2 class="font-display text-3xl">Bacaan terkait</h2>
+    <div class="mt-6 grid gap-4 sm:grid-cols-2">
+      {relatedLinks.map((link) => (
+        <a href={link.href} class="rounded-2xl border border-[var(--forest)]/10 bg-[var(--paper)] p-5 text-sm font-bold text-[var(--red)] transition hover:shadow-md">
+          {link.label} <span aria-hidden="true">↗</span>
+        </a>
+      ))}
+    </div>
+  </section>
+)}
+
+<p class="mt-10"><a href="/" class="inline-flex items-center gap-2 text-sm font-bold text-[var(--red)] transition hover:gap-3">← Kembali ke beranda</a></p>
