@@ -1,8 +1,16 @@
 ---
+import attractions from '../data/attractions.json';
 import ArticleLayout from '../layouts/ArticleLayout.astro';
 
-const title = 'Sekitar Monas: Istiqlal, Katedral & Museum Nasional';
-const description = 'Pilihan di sekitar Monas: Istiqlal, Katedral Jakarta dan Museum Nasional. Konfirmasikan akses pengunjung serta rute dari pintu keluar Monas yang aktif.';
+const corridor = [
+  { slug: 'pantjoran-tea-house', hint: 'Mulai dari Halte Glodok dan lihat bangunan sudut di Jalan Pancoran.' },
+  { slug: 'petak-enam', hint: 'Pilih tempat makan di koridor Pancoran sebelum melanjutkan perjalanan.' },
+  { slug: 'stasiun-jakarta-kota', hint: 'Gunakan Stasiun Beos sebagai titik masuk untuk berjalan ke Taman Fatahillah dan museum.' },
+  { slug: 'sunda-kelapa', hint: 'Lanjutkan dengan kendaraan dari Kota Tua ke pelabuhan. Jika waktunya cukup, singgah di Museum Bahari atau Masjid Luar Batang.' },
+];
+
+const title = 'Tempat Wisata Sekitar Monas: Gambir, Menteng dan Kota Tua';
+const description = 'Jelajahi museum, taman, tempat ibadah dan kawasan bersejarah dari Monas hingga Kota Tua. Pilih tujuan berdasarkan kawasan dan buka peta setiap tempat.';
 ---
 
 <ArticleLayout title={title} description={description} navLabel="Sekitar Monas">
@@ -11,6 +19,29 @@ const description = 'Pilihan di sekitar Monas: Istiqlal, Katedral Jakarta dan Mu
   <p class="mt-6 text-lg leading-8 text-[var(--muted)]">
     Istiqlal, Katedral Jakarta dan Museum Nasional dapat dipertimbangkan sebagai kunjungan lanjutan. Rute serta waktu berjalan bergantung pada pintu keluar Monas yang aktif, penyeberangan dan kondisi hari itu; konfirmasikan akses masing-masing tujuan.
   </p>
+
+  <section class="mt-12" aria-labelledby="rute-utara">
+    <h2 id="rute-utara" class="font-display text-3xl">Rute Glodok, Kota Tua, dan Sunda Kelapa</h2>
+    <ol class="mt-5 list-decimal space-y-3 pl-5 text-sm leading-7 text-[var(--muted)]">
+      {corridor.map(({ slug, hint }) => (
+        <li><a class="font-bold text-[var(--red)]" href={`/sekitar/${slug}/`}>{attractions.find((place) => place.slug === slug)?.name}</a> · {hint}</li>
+      ))}
+    </ol>
+  </section>
+
+  <section class="mt-12" aria-labelledby="destinasi">
+    <h2 id="destinasi" class="font-display text-3xl">Tempat wisata menurut kawasan</h2>
+    {Array.from(new Set(attractions.map((place) => place.area))).map((area) => (
+      <div class="mt-8">
+        <h3 class="font-display text-2xl">{area}</h3>
+        <ul class="mt-4 grid gap-3 sm:grid-cols-2">
+          {attractions.filter((place) => place.area === area).map((place) => (
+            <li><a class="block rounded-2xl border border-[var(--forest)]/10 bg-[var(--paper)] p-4 text-sm font-bold hover:text-[var(--red)]" href={`/sekitar/${place.slug}/`}>{place.name} <span aria-hidden="true">↗</span></a></li>
+          ))}
+        </ul>
+      </div>
+    ))}
+  </section>
 
   <h2 class="mt-14 font-display text-3xl">Masjid Istiqlal · Konfirmasi rute & akses</h2>
   <p class="mt-4 text-sm leading-7 text-[var(--muted)]">

@@ -661,6 +661,27 @@ const faqLd = {
         </div>
       </section>
 
+      <section id="wisata-sekitar" class="border-t border-[var(--forest)]/10 py-16 sm:py-20" aria-labelledby="judul-wisata-sekitar">
+        <div class="section-shell">
+          <h2 id="judul-wisata-sekitar" class="display-title">Wisata sekitar Monas</h2>
+          <div class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {[
+              { area: 'Gambir', links: [['istiqlal', 'Masjid Istiqlal'], ['katedral', 'Katedral Jakarta'], ['museum-nasional', 'Museum Nasional Indonesia']] },
+              { area: 'Menteng dan Senen', links: [['taman-suropati', 'Taman Suropati'], ['taman-ismail-marzuki', 'Taman Ismail Marzuki'], ['museum-sumpah-pemuda', 'Museum Sumpah Pemuda']] },
+              { area: 'Glodok, Kota Tua, dan Sunda Kelapa', links: [['pantjoran-tea-house', 'Pantjoran Tea House'], ['taman-fatahillah', 'Taman Fatahillah'], ['sunda-kelapa', 'Pelabuhan Sunda Kelapa']] },
+            ].map(({ area, links }) => (
+              <article class="rounded-[2rem] border border-[var(--forest)]/10 bg-white/40 p-7">
+                <h3 class="font-display text-2xl">{area}</h3>
+                <ul class="mt-4 space-y-3 text-sm font-bold text-[var(--red)]">
+                  {links.map(([slug, label]) => <li><a class="hover:underline" href={`/sekitar/${slug}/`}>{label} <span aria-hidden="true">↗</span></a></li>)}
+                </ul>
+              </article>
+            ))}
+          </div>
+          <a href="/sekitar/" class="mt-8 inline-block text-sm font-bold text-[var(--red)] underline">Lihat semua tempat wisata</a>
+        </div>
+      </section>
+
       <section id="galeri" class="bg-[var(--paper)] py-24 sm:py-32">
         <div class="section-shell">
           <div class="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">

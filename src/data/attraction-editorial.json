@@ -1,0 +1,420 @@
+{
+  "istiqlal": {
+    "location": "Jl. Taman Wijaya Kusuma",
+    "history": "Rancangan Frederich Silaban untuk masjid nasional diresmikan pada 1978. Nama Istiqlal berarti kemerdekaan, tema yang juga dibawa oleh letaknya di dekat Monas.",
+    "features": "Bandingkan bentang kubah dengan deret kolom penyangga dan garis mendatar serambi. Dari ruang yang diizinkan, ambil waktu melihat bagaimana cahaya berubah dari serambi ke ruang salat.",
+    "walk": "Dari sisi timur laut Monas, lanjut ke Jalan Katedral dan gunakan penyeberangan menuju pintu tamu Istiqlal. Jika ingin ke Katedral, tanyakan akses Terowongan Silaturahmi.",
+    "photo": "Gunakan halaman yang terbuka bagi pengunjung untuk memotret kubah dan menara dalam satu bingkai. Hindari memotret jamaah dari dekat.",
+    "faq": {
+      "q": "Bisakah melihat ruang salat?",
+      "a": "Ikuti jalur yang diarahkan petugas dan pilih waktu di luar salat berjamaah."
+    }
+  },
+  "katedral": {
+    "location": "Jl. Katedral No. 7B",
+    "history": "Gereja yang berdiri sekarang selesai pada 1901. Letaknya berhadapan dengan Istiqlal dan keduanya dihubungkan oleh Terowongan Silaturahmi.",
+    "features": "Dua menara ramping, jendela kaca patri, dan lengkung runcing membentuk fasad neo-Gotik. Perhatikan pola jendela dari depan sebelum menyusuri sisi bangunan.",
+    "walk": "Mulai dari trotoar Jalan Katedral, lihat muka gereja dari pintu utama, lalu menuju Lapangan Banteng jika ingin melanjutkan perjalanan.",
+    "photo": "Ambil foto dari halaman yang dibuka bagi pengunjung. Mundur secukupnya agar kedua ujung menara masuk bingkai.",
+    "faq": {
+      "q": "Bagaimana jika sedang misa?",
+      "a": "Tetap di area yang diizinkan dan dahulukan akses jemaat."
+    }
+  },
+  "museum-nasional": {
+    "location": "Jl. Medan Merdeka Barat No. 12",
+    "history": "Julukan Gedung Gajah berasal dari arca hadiah Raja Chulalongkorn pada 1871. Koleksi museum menghubungkan temuan arkeologi dan tradisi dari berbagai wilayah Nusantara.",
+    "features": "Mulai dari arca di depan gedung. Di ruang pamer, baca asal benda sebelum membandingkan pola pada perunggu, tekstil dan keramik.",
+    "walk": "Dari sisi barat Monas, seberangi Medan Merdeka Barat di penyeberangan resmi dan cari loket museum sebelum menuju ruang koleksi pilihan.",
+    "photo": "Bingkai arca gajah dengan fasad dari pelataran, lalu cek tanda fotografi di tiap ruang pamer.",
+    "faq": {
+      "q": "Satu koleksi untuk kunjungan singkat?",
+      "a": "Pilih arca atau tekstil dan baca keterangan asal beberapa benda sebelum pindah ruang."
+    }
+  },
+  "galeri-nasional": {
+    "location": "Jl. Medan Merdeka Timur No. 14",
+    "history": "Galeri Nasional mengembangkan koleksi seni rupa Indonesia dan ruang pamer yang mempertemukan karya lintas generasi.",
+    "features": "Bedakan bangunan lama di kompleks dari ruang pamer yang dipakai untuk instalasi. Lihat beberapa karya dari dekat lalu mundur untuk membaca susunannya.",
+    "walk": "Dari koridor Gambir, menuju pintu Galeri di Medan Merdeka Timur dan cocokkan gedung dengan nama pameran pada tiket.",
+    "photo": "Bidik beranda dari halaman. Di ruang pamer, ikuti ketentuan tiap pameran terutama untuk lampu kilat.",
+    "faq": {
+      "q": "Apakah selalu ada pameran yang sama?",
+      "a": "Lihat agenda Galeri untuk membedakan koleksi tetap dan pameran temporer."
+    }
+  },
+  "lapangan-banteng": {
+    "location": "Jl. Lapangan Banteng",
+    "history": "Lapangan yang dahulu dikenal sebagai Waterlooplein kini menempatkan Monumen Pembebasan Irian Barat di tengah ruang publik.",
+    "features": "Lihat patung di puncak monumen dari sumbu lapangan lalu perhatikan perbedaan ketinggian dari jalur melingkar.",
+    "walk": "Dari Katedral, gunakan trotoar menuju pintu taman. Susuri satu sisi lapangan dahulu sebelum mendekati pelataran monumen.",
+    "photo": "Ambil gambar dari ujung lapangan agar dasar monumen dan sosok di puncak terlihat utuh.",
+    "faq": {
+      "q": "Apakah kunjungan harus menunggu pertunjukan air?",
+      "a": "Tidak. Jalur taman dan monumen dapat menjadi fokus kunjungan pada jam akses taman."
+    }
+  },
+  "pasar-baru": {
+    "location": "Gerbang Pasar Baru, Jl. Pos",
+    "history": "Koridor dagang Pasar Baru berkembang di dekat pusat pemerintahan lama Batavia. Perdagangan kain dan toko keluarga masih membentuk wajah jalan.",
+    "features": "Amati perubahan ukuran ruko, papan nama serta bentuk serambi dari gerbang Jalan Pos menuju bagian tengah.",
+    "walk": "Mulai dari Gedung Kesenian, seberangi Jalan Pos melalui jalur resmi dan masuk melalui gerbang bertuliskan Pasar Baru.",
+    "photo": "Bingkai gerbang dari trotoar Jalan Pos, bukan dari jalur kendaraan masuk.",
+    "faq": {
+      "q": "Di mana mulai mencari kain?",
+      "a": "Susuri ruas utama dari sisi Jalan Pos dan bandingkan jenis kain sebelum memasuki gang."
+    }
+  },
+  "gedung-kesenian": {
+    "location": "Jl. Gedung Kesenian No. 1",
+    "history": "Gedung pertunjukan ini berakar pada masa teater Batavia dan masih digunakan untuk pementasan.",
+    "features": "Tiang depan, bidang segitiga di atas beranda, dan komposisi jendela simetris menunjukkan bentuk teater neoklasik.",
+    "walk": "Dari halte di sekitar Pasar Baru, menuju Jalan Gedung Kesenian. Jika memiliki tiket, cari pintu sesuai arahan penyelenggara.",
+    "photo": "Foto deret tiang dari sudut trotoar yang menghadap serambi.",
+    "faq": {
+      "q": "Perlu tiket untuk mengamati gedung?",
+      "a": "Fasad dapat dilihat dari trotoar. Akses ruang pertunjukan mengikuti acara."
+    }
+  },
+  "taman-suropati": {
+    "location": "Jl. Taman Suropati",
+    "history": "Taman ini tumbuh bersama rancangan kawasan Menteng dan kini menggabungkan ruang hijau dengan karya patung Asia Tenggara.",
+    "features": "Perhatikan letak patung terhadap jalur melingkar dan kanopi pohon, lalu baca plakat untuk mengetahui asal karya.",
+    "walk": "Masuk dari sisi Teuku Umar, ikuti loop pejalan kaki, lalu kembali ke titik masuk sebelum meneruskan ke Taman Menteng.",
+    "photo": "Gunakan sisi jalur untuk memasukkan patung dan pohon tanpa menghalangi pengguna taman.",
+    "faq": {
+      "q": "Bisa dikunjungi singkat?",
+      "a": "Satu putaran sambil berhenti di beberapa plakat sudah memberi gambaran ruang taman."
+    }
+  },
+  "taman-menteng": {
+    "location": "Jl. HOS Cokroaminoto",
+    "history": "Taman Menteng menempati lokasi bekas Stadion Menteng, yang memberi konteks pada peran olahraga di kawasan ini.",
+    "features": "Bandingkan rumah kaca dengan lapangan terbuka dan lihat bagaimana jalur taman memisahkan area olahraga dari area santai.",
+    "walk": "Masuk dari HOS Cokroaminoto. Lihat rumah kaca, ikuti jalur di tepi lapangan, lalu keluar melalui sisi yang paling dekat dengan tujuan berikutnya.",
+    "photo": "Ambil sudut serong dari jalur agar garis rumah kaca terlihat tanpa masuk ke lapangan.",
+    "faq": {
+      "q": "Apakah rumah kaca selalu terbuka?",
+      "a": "Akses interior bergantung pada penggunaan ruang. Eksterior dapat diamati dari jalur taman."
+    }
+  },
+  "taman-ismail-marzuki": {
+    "location": "Jl. Cikini Raya No. 73",
+    "history": "Pusat kesenian yang menyandang nama komponis Ismail Marzuki menjadi tempat bertemunya pertunjukan, seni rupa dan kegiatan sastra di Cikini.",
+    "features": "Baca papan nama gedung di plaza. Ruang teater, perpustakaan dan area pamer memiliki pintu dan jadwal yang berbeda.",
+    "walk": "Masuk dari Cikini Raya, lihat direktori kompleks, lalu menuju gedung sesuai agenda. Jalan kaki ke luar kompleks sebelum memilih tempat makan di koridor Cikini.",
+    "photo": "Gunakan plaza untuk menangkap hubungan antargedung dan sisakan ruang bagi antrean penonton.",
+    "faq": {
+      "q": "Apakah satu tiket mencakup seluruh kompleks?",
+      "a": "Ketentuan masuk mengikuti gedung atau acara pilihan."
+    }
+  },
+  "tugu-proklamasi": {
+    "location": "Jl. Proklamasi",
+    "history": "Kawasan ini menandai lokasi pembacaan proklamasi kemerdekaan Indonesia pada 17 Agustus 1945.",
+    "features": "Lihat patung Soekarno dan Hatta bersama lempeng naskah di tengah, kemudian baca keterangan pada pelataran.",
+    "walk": "Dari Jalan Proklamasi, ikuti jalur utama ke plaza dan kembali melalui jalur publik setelah melihat monumen dari kedua sisi.",
+    "photo": "Foto dari tengah jalur yang menghadap patung agar kedua tokoh dan naskah masuk satu bingkai.",
+    "faq": {
+      "q": "Apakah rumah tempat pembacaan masih menjadi ruang utama kunjungan?",
+      "a": "Fokus kunjungan sekarang adalah monumen dan penanda di kawasan."
+    }
+  },
+  "museum-joang": {
+    "location": "Jl. Menteng Raya No. 31",
+    "history": "Bekas Hotel Schomper dipakai pemuda pada masa perjuangan kemerdekaan. Koleksinya memberi konteks bagi peristiwa sekitar 1945.",
+    "features": "Cari nama gedung pada beranda bertiang. Di dalam, perhatikan bagaimana foto, dokumen dan kendaraan merekam perubahan dari masa pendudukan ke awal Republik.",
+    "walk": "Cari nomor 31 dari Menteng Raya, mulai dari ruang pengantar lalu lanjutkan ke area kendaraan sesuai petunjuk museum.",
+    "photo": "Ambil fasad dari halaman agar tulisan Gedung Joang 45 terbaca.",
+    "faq": {
+      "q": "Bagian apa yang cocok untuk kunjungan pertama?",
+      "a": "Mulai dengan narasi perjuangan pemuda sebelum melihat koleksi kendaraan bila dibuka."
+    }
+  },
+  "museum-sumpah-pemuda": {
+    "location": "Jl. Kramat Raya No. 106",
+    "history": "Rumah di Kramat Raya menjadi salah satu tempat yang terkait Kongres Pemuda II tahun 1928, ketika ikrar yang dikenal sebagai Sumpah Pemuda dirumuskan.",
+    "features": "Perhatikan skala rumah dan susunan ruang sebelum membaca daftar organisasi. Hubungkan kelompok pemuda dengan tempat mereka bertemu.",
+    "walk": "Cari nomor 106 di Kramat Raya dan mulailah dari ruang kronologi kongres. Kembali ke jalan utama melalui pintu pengunjung.",
+    "photo": "Foto tampak depan dari halaman dan beri ruang bagi rombongan sekolah.",
+    "faq": {
+      "q": "Apa yang sebaiknya dibaca lebih dulu?",
+      "a": "Urutan Kongres Pemuda II membantu menjelaskan tokoh dan organisasi dalam ruang berikutnya."
+    }
+  },
+  "museum-kebangkitan": {
+    "location": "Jl. Abdul Rahman Saleh No. 26",
+    "history": "Bekas sekolah dokter STOVIA menghubungkan pendidikan kolonial dengan pembentukan Budi Utomo pada 1908.",
+    "features": "Amati koridor yang menghadap halaman dan bandingkan bekas ruang pendidikan dengan ruang yang menjelaskan gerakan nasional.",
+    "walk": "Dari koridor Senen, cari pintu di Jalan Abdul Rahman Saleh. Ikuti sayap ruang STOVIA sebelum menuju materi pergerakan nasional.",
+    "photo": "Bingkai deret bukaan koridor dari halaman jika bagian ini terbuka.",
+    "faq": {
+      "q": "Apa bedanya dengan Museum Sumpah Pemuda?",
+      "a": "Di sini, fokusnya STOVIA dan kebangkitan organisasi awal abad ke-20."
+    }
+  },
+  "museum-thamrin": {
+    "location": "Jl. Kenari II No. 15",
+    "history": "Museum ini mengangkat kiprah Mohammad Husni Thamrin dan isu perkotaan yang ia perjuangkan di Batavia.",
+    "features": "Perhatikan rumah beratap genteng dan patung di halaman, lalu cari dokumen yang menghubungkan Thamrin dengan kehidupan kampung Jakarta.",
+    "walk": "Dari Kramat Raya, belok menuju Kenari II. Gunakan pin museum untuk ruas terakhir dan cari pintu halaman.",
+    "photo": "Gunakan sisi halaman untuk memasukkan patung dan bagian depan rumah.",
+    "faq": {
+      "q": "Apa pasangan kunjungan terdekat dengan tema sejarah?",
+      "a": "Museum Sumpah Pemuda memberi konteks tentang gerakan pemuda pada masa yang beririsan."
+    }
+  },
+  "museum-tekstil": {
+    "location": "Jl. KS Tubun No. 2–4",
+    "history": "Koleksi museum merekam teknik dan ragam kain Nusantara, termasuk batik, tenun dan penggunaan pewarna alami.",
+    "features": "Bandingkan motif dengan struktur kain. Lihat bagian mana yang berasal dari susunan benang dan bagian mana yang dihasilkan dengan pewarnaan motif.",
+    "walk": "Masuk dari KS Tubun, lihat ruang koleksi terlebih dahulu dan sisakan waktu untuk lokakarya bila ada sesi.",
+    "photo": "Ambil tampak beranda dari halaman. Cek pembatasan sebelum memotret kain dalam ruang gelap.",
+    "faq": {
+      "q": "Dapatkah ikut membatik?",
+      "a": "Tanyakan slot, biaya dan durasi sesi kepada petugas sebelum berkeliling."
+    }
+  },
+  "sarinah": {
+    "location": "Jl. M.H. Thamrin No. 11",
+    "history": "Sarinah berkembang dari proyek toko serba ada pada awal masa Republik dan kini menampilkan produk berbagai daerah.",
+    "features": "Cari relief bersejarah serta bandingkan kerajinan yang dibedakan menurut bahan, seperti anyaman, kayu dan kain.",
+    "walk": "Dari koridor Thamrin, masuk melalui pintu utama dan lihat direktori untuk memilih relief serta lantai kerajinan.",
+    "photo": "Foto fasad dari trotoar Thamrin yang lebar. Jaga jalur pejalan kaki di depan pintu.",
+    "faq": {
+      "q": "Perlu belanja untuk melihat relief?",
+      "a": "Cari letak relief melalui direktori dan ikuti akses area publik gedung."
+    }
+  },
+  "bundaran-hi": {
+    "location": "Bundaran HI, Jl. M.H. Thamrin",
+    "history": "Monumen Selamat Datang dibuat untuk menyambut tamu Asian Games 1962 dan menjadi penanda koridor hotel serta perkantoran di Thamrin.",
+    "features": "Perhatikan bentuk gestur dua sosok di atas tiang dan pantulan air dari pinggir bundaran.",
+    "walk": "Gunakan pintu keluar MRT Bundaran HI atau halte sekitar, kemudian amati patung dari trotoar. Lanjut ke Sarinah melalui sisi Thamrin yang sama.",
+    "photo": "Foto dari trotoar atau jembatan yang terbuka. Jangan menyeberang ke pulau bundaran.",
+    "faq": {
+      "q": "Waktu mana untuk memotret lalu lintas dan lampu?",
+      "a": "Menjelang senja, pilih titik tetap di trotoar dengan pandangan terbuka."
+    }
+  },
+  "taman-fatahillah": {
+    "location": "Jl. Taman Fatahillah",
+    "history": "Alun-alun di depan bekas balai kota menjadi pusat orientasi kawasan pemerintahan lama Batavia dan kini menghubungkan beberapa museum.",
+    "features": "Dari tengah lapangan, kenali bekas balai kota di selatan, Museum Wayang di barat, dan Museum Seni Rupa di timur.",
+    "walk": "Dari Stasiun Jakarta Kota, ikuti jalur pejalan kaki ke lapangan. Putari perimeter sebelum menentukan museum pertama.",
+    "photo": "Dari bagian utara lapangan, bingkai fasad balai kota dan sisakan ruang bagi pengguna sepeda.",
+    "faq": {
+      "q": "Jika hanya punya waktu untuk satu museum?",
+      "a": "Pilih Museum Sejarah untuk sejarah kota, atau Museum Wayang untuk koleksi pertunjukan."
+    }
+  },
+  "museum-sejarah": {
+    "location": "Jl. Taman Fatahillah No. 1",
+    "history": "Bekas Stadhuis Batavia kini menjadi Museum Sejarah Jakarta. Bangunan ini memberi konteks bagi fungsi administrasi dan perkembangan kota pelabuhan.",
+    "features": "Amati sumbu pintu dan menara atap dari lapangan, lalu bandingkan fasad yang resmi dengan ukuran ruang di dalam.",
+    "walk": "Dari alun-alun, menuju pintu museum pada sisi selatan. Baca kronologi kota sebelum menuju ruang koleksi pilihan.",
+    "photo": "Foto dari Taman Fatahillah untuk mendapatkan tampak depan tanpa menghalangi pintu.",
+    "faq": {
+      "q": "Apakah Museum Fatahillah dan Museum Sejarah Jakarta sama?",
+      "a": "Kedua nama merujuk pada museum di bekas balai kota."
+    }
+  },
+  "museum-wayang": {
+    "location": "Jl. Pintu Besar Utara No. 27",
+    "history": "Museum Wayang menempatkan seni pertunjukan Indonesia dan boneka dari berbagai tempat dalam bangunan lama di tepi Taman Fatahillah.",
+    "features": "Bandingkan wayang kulit pipih dengan bentuk tiga dimensi wayang golek. Perhatikan sendi, bahan dan cara tokoh dibedakan.",
+    "walk": "Dari lapangan, arahkan langkah ke sisi barat. Ikuti ruang koleksi lalu lihat agenda pertunjukan sebelum menuju museum berikutnya.",
+    "photo": "Bingkai daun jendela dan balkon dari sisi lapangan. Patuhi aturan foto koleksi.",
+    "faq": {
+      "q": "Apakah kunjungan selalu mencakup pertunjukan?",
+      "a": "Lihat agenda karena jam pertunjukan dan jam museum dapat berbeda."
+    }
+  },
+  "museum-senirupa": {
+    "location": "Jl. Pos Kota No. 2",
+    "history": "Museum menempati bekas gedung Raad van Justitie. Koleksi seni rupa dan keramik sekarang menggunakan ruang bekas pengadilan itu.",
+    "features": "Lihat deret tiang bergaya neoklasik di luar. Di dalam, bandingkan bentuk keramik guna sehari-hari dengan karya keramik artistik.",
+    "walk": "Berjalan ke sisi timur Taman Fatahillah, naik melalui jalur masuk yang terbuka dan bagi waktu antara dua kelompok koleksi.",
+    "photo": "Bingkai portiko dari tepi alun-alun sebelum mendekat ke pintu.",
+    "faq": {
+      "q": "Apakah ada lukisan dan keramik?",
+      "a": "Keduanya menjadi bagian dari fokus pamer museum."
+    }
+  },
+  "museum-bi": {
+    "location": "Jl. Pintu Besar Utara No. 3",
+    "history": "Bekas gedung De Javasche Bank kini memperkenalkan sejarah bank sentral. Koleksi uangnya membantu menjelaskan perubahan alat pembayaran dan kebijakan moneter.",
+    "features": "Perhatikan fasad kolonial dan ikuti pameran dari konteks gedung menuju koleksi numismatik. Lihat keterangan periode pada uang sebelum membandingkan desainnya.",
+    "walk": "Dari Stasiun Jakarta Kota, gunakan penyeberangan resmi menuju Jalan Pintu Besar Utara. Mulai dari ruang sejarah dan sisakan waktu untuk koleksi uang.",
+    "photo": "Ambil foto fasad dari sisi trotoar yang memberi jarak dari pintu utama.",
+    "faq": {
+      "q": "Bagaimana masuk jika datang sendiri?",
+      "a": "Tiket individu dijual di lokasi sesuai ketentuan Bank Indonesia."
+    }
+  },
+  "museum-mandiri": {
+    "location": "Jl. Lapangan Stasiun No. 1",
+    "history": "Gedung bekas Nederlandsche Handel-Maatschappij memperlihatkan cara bank dagang beroperasi sebelum layanan digital.",
+    "features": "Bandingkan kisi loket, peralatan hitung dan ruang penyimpanan. Perhatikan letak loket terhadap alur orang di aula.",
+    "walk": "Dari Stasiun Jakarta Kota, cari pintu museum di sisi koridor Lapangan Stasiun. Mulai dari aula dan ikuti jalur ruang pamer.",
+    "photo": "Gunakan sudut trotoar untuk menampilkan badan tengah dan dua sayap. Di dalam, cek aturan foto.",
+    "faq": {
+      "q": "Apa bedanya dengan Museum Bank Indonesia?",
+      "a": "Museum Bank Mandiri menonjolkan ruang serta perlengkapan operasional bank dagang."
+    }
+  },
+  "kali-besar": {
+    "location": "Jl. Kali Besar Barat dan Timur",
+    "history": "Kanal Kali Besar merupakan bagian dari jaringan air dan perdagangan Batavia. Deretan bangunan di tepi kanal merekam perkembangan kawasan niaga.",
+    "features": "Amati perubahan bentuk gudang, ruko dan kantor ketika melihat dari satu tepi kanal. Jembatan memberi sudut untuk membandingkan kedua sisi.",
+    "walk": "Dari Taman Fatahillah, menuju tepi Kali Besar, susuri jalur publik ke utara, lalu lanjut ke Jembatan Kota Intan jika jalurnya terbuka.",
+    "photo": "Ambil gambar sepanjang sumbu kanal dari jembatan pejalan kaki atau sisi yang tidak menghalangi lintasan.",
+    "faq": {
+      "q": "Dapatkah berjalan tanpa masuk museum?",
+      "a": "Ya. Gunakan tepian dan jembatan publik yang terbuka."
+    }
+  },
+  "toko-merah": {
+    "location": "Jl. Kali Besar Barat No. 11",
+    "history": "Bangunan dari abad ke-18 di tepi Kali Besar dikenal lewat fasad merah dan kaitannya dengan sejarah niaga Batavia.",
+    "features": "Lihat simetri dua pintu, deret jendela dan warna dinding. Tampak depan paling mudah dibaca dari sedikit jarak di seberang kanal.",
+    "walk": "Ikuti Kali Besar Barat sampai fasad merah. Jika ingin melihat dari seberang, gunakan jembatan publik dan kembali melalui trotoar.",
+    "photo": "Bingkai dua pintu dari seberang kanal atau dari titik aman di trotoar.",
+    "faq": {
+      "q": "Apakah ruang dalam selalu terbuka?",
+      "a": "Rencanakan melihat fasad dan cek akses ruang dalam pada hari kunjungan."
+    }
+  },
+  "dharma-bhakti": {
+    "location": "Jl. Kemenangan III No. 19",
+    "history": "Kelenteng yang juga disebut Jin De Yuan atau Kim Tek Ie berakar pada abad ke-17 dan tetap digunakan untuk sembahyang.",
+    "features": "Amati gerbang, ornamen atap, pilar dan susunan altar dari area yang terbuka. Perhatikan jalur umat sebelum berpindah posisi.",
+    "walk": "Mulai dari Jalan Pancoran, masuk ke Petak Sembilan, lalu cari nomor 19 di Jalan Kemenangan III.",
+    "photo": "Bingkai gerbang dari sisi jalan dan minta izin sebelum memotret altar atau kegiatan ibadah.",
+    "faq": {
+      "q": "Apakah tiket diperlukan?",
+      "a": "Jakarta Tourism mencantumkan bahwa akses masuk gratis."
+    }
+  },
+  "gereja-santa-maria": {
+    "location": "Jl. Kemenangan III No. 47",
+    "history": "Gereja Santa Maria de Fatima menggunakan bangunan bergaya rumah Tionghoa di Glodok dan mempertahankan karakter halaman serta atapnya.",
+    "features": "Perhatikan bentuk atap melengkung, pilar merah dan tanda salib. Unsur-unsur itu dapat dilihat dari area depan tanpa mengganggu ibadah.",
+    "walk": "Dari Dharma Bhakti, lanjutkan di Jalan Kemenangan III dan cari gerbang gereja. Sisakan jalan bagi warga di gang sempit.",
+    "photo": "Ambil tampak muka dari halaman jika diizinkan. Hindari mengambil foto saat umat memasuki gereja.",
+    "faq": {
+      "q": "Apa yang bisa dilihat bila gereja tutup?",
+      "a": "Bentuk atap dan bagian depan tetap menjadi fokus dari ruang publik yang aman."
+    }
+  },
+  "museum-bahari": {
+    "location": "Jl. Pasar Ikan No. 1",
+    "history": "Museum Bahari menempati gudang lama di dekat pelabuhan. Koleksi perahu dan alat pelayaran menghubungkan fungsi bangunan dengan sejarah maritim Nusantara.",
+    "features": "Lihat bentang ruang gudang, lalu bandingkan bentuk lambung perahu menurut fungsi dan perairan yang dilaluinya.",
+    "walk": "Masuk dari Jalan Pasar Ikan, ikuti ruang gudang sesuai jalur museum dan teruskan ke halaman Menara Syahbandar jika aksesnya dibuka.",
+    "photo": "Foto tampak gudang dari halaman. Sisakan jarak dari koleksi perahu saat memotret di dalam.",
+    "faq": {
+      "q": "Apa yang dilihat sebelum menuju pelabuhan?",
+      "a": "Pilih satu perahu atau model kapal dan baca fungsi serta daerah asalnya."
+    }
+  },
+  "sunda-kelapa": {
+    "location": "Jl. Maritim, Penjaringan",
+    "history": "Sunda Kelapa berkembang sebagai pelabuhan perdagangan dan masih digunakan untuk kegiatan pelayaran serta bongkar muat.",
+    "features": "Perhatikan lambung perahu kayu dan bagaimana kapal ditambatkan. Amati aktivitas dari area yang ditunjukkan petugas.",
+    "walk": "Dari Pasar Ikan, lanjut dengan kendaraan menuju gerbang pelabuhan. Tanyakan batas jalur publik sebelum berjalan di dermaga.",
+    "photo": "Pilih sudut yang memperlihatkan deret haluan dari area yang diizinkan. Jauhi area alat angkut.",
+    "faq": {
+      "q": "Bolehkah naik ke kapal?",
+      "a": "Tanyakan kepada awak dan petugas. Rencanakan kunjungan dari area tepi dermaga."
+    }
+  },
+  "gereja-sion": {
+    "location": "Jl. Pangeran Jayakarta No. 1",
+    "history": "Gereja Sion berasal dari akhir abad ke-17 dan dikenal sebagai gereja Portugis lama di dekat jalur menuju Kota Tua.",
+    "features": "Perhatikan dinding tebal, bentuk jendela dan atap yang sederhana sebelum melihat interior jika pintu dibuka.",
+    "walk": "Dari Stasiun Jakarta Kota, ikuti penyeberangan resmi ke arah Pangeran Jayakarta. Masuk halaman hanya saat akses pengunjung dibuka.",
+    "photo": "Bidik bentuk atap dan dinding dari halaman tanpa memotret jemaat.",
+    "faq": {
+      "q": "Apakah sebaiknya datang saat ibadah?",
+      "a": "Pilih waktu di luar jadwal ibadah untuk berkunjung dan mengamati arsitektur."
+    }
+  },
+  "jembatan-kota-intan": {
+    "location": "Jl. Kali Besar Barat, ujung utara",
+    "history": "Jembatan angkat ini merupakan jejak hubungan antara lalu lintas darat dan jalur air di Batavia.",
+    "features": "Perhatikan mekanisme balok, rangka kayu dan kaitannya dengan ruang yang diperlukan kapal untuk lewat.",
+    "walk": "Susuri Kali Besar ke utara dan amati jembatan dari jalur publik. Lanjut ke Pasar Ikan dengan kendaraan jika trotoar terputus.",
+    "photo": "Ambil sudut diagonal dari tepi kanal sehingga rangka dan kedua ujung jembatan terlihat.",
+    "faq": {
+      "q": "Haruskah naik jembatan untuk melihat mekanismenya?",
+      "a": "Rangka dapat diamati dari tepi kanal. Ikuti penutupan setempat."
+    }
+  },
+  "menara-syahbandar": {
+    "location": "Jl. Pasar Ikan, dekat Museum Bahari",
+    "history": "Menara Syahbandar dibangun untuk pengawasan pelabuhan dekat muara. Letaknya membantu menjelaskan hubungan antara gudang, perairan dan kontrol kapal.",
+    "features": "Lihat bukaan di bagian puncak serta arah pandangnya terhadap pelabuhan. Bandingkan bentuk menara yang vertikal dengan gudang memanjang di dekatnya.",
+    "walk": "Dari pintu Museum Bahari, cari pelataran menara di koridor Pasar Ikan. Cek akses tangga sebelum merencanakan naik.",
+    "photo": "Bingkai menara dari pelataran agar atap dan dasar terlihat sekaligus.",
+    "faq": {
+      "q": "Apakah harus naik?",
+      "a": "Pelataran memberi pandangan ke bentuk menara dan hubungan letaknya dengan museum."
+    }
+  },
+  "candra-naya": {
+    "location": "Jl. Gajah Mada, Green Central City",
+    "history": "Rumah keluarga Khouw ini memperlihatkan sejarah permukiman dan perdagangan Tionghoa di kawasan Glodok.",
+    "features": "Ikuti susunan ruang dari serambi ke halaman. Perhatikan peralihan antara kisi kayu serta atap rumah lama dan menara modern di belakang.",
+    "walk": "Masuk melalui kompleks Green Central City di Jalan Gajah Mada. Tanyakan jalur menuju halaman Candra Naya sebelum melanjutkan ke Jalan Pancoran.",
+    "photo": "Ambil bingkai serambi dari halaman yang diizinkan. Sudut rendah membantu menampilkan garis atap.",
+    "faq": {
+      "q": "Apakah Candra Naya sama dengan Petak Enam?",
+      "a": "Candra Naya adalah rumah bersejarah di Gajah Mada, sedangkan Petak Enam berada di Jalan Pancoran."
+    }
+  },
+  "petak-enam": {
+    "location": "Jl. Pancoran No. 43",
+    "history": "Petak Enam menggunakan kembali bangunan Chandra sebagai tempat makan dan singgah di koridor niaga Glodok.",
+    "features": "Lihat pintu bertuliskan Petak Enam, lalu perhatikan susunan kios menghadap halaman dan lorong.",
+    "walk": "Dari Pantjoran Tea House, susuri Pancoran menuju nomor 43. Telusuri kedai sebelum memilih meja, lalu lanjut ke Petak Sembilan.",
+    "photo": "Foto papan nama dari tepi pintu tanpa menghalangi antrean. Dari halaman, gunakan sudut yang memperlihatkan deretan kedai.",
+    "faq": {
+      "q": "Apakah semua kedai buka bersamaan?",
+      "a": "Cek jam kedai tujuan karena masing-masing bisa mengikuti jadwal berbeda."
+    }
+  },
+  "stasiun-jakarta-kota": {
+    "location": "Jl. Stasiun Kota, Pinangsia",
+    "history": "Stasiun yang dikenal sebagai Beos menunjukkan peran kereta dalam menghubungkan Batavia dengan daerah sekitarnya dan masih melayani perjalanan komuter.",
+    "features": "Cari bukaan melengkung dan bentang aula. Lihat bagaimana ruang publik mengarahkan penumpang ke pintu peron.",
+    "walk": "Keluar menuju koridor Pintu Besar Utara melalui pelintasan publik, lalu berjalan ke museum bank atau Taman Fatahillah.",
+    "photo": "Ambil fasad dari titik publik yang tidak mengganggu keluar masuk penumpang.",
+    "faq": {
+      "q": "Perlu tiket untuk melihat fasad?",
+      "a": "Fasad dapat dilihat dari area publik. Tiket perjalanan diperlukan untuk masuk peron."
+    }
+  },
+  "masjid-luar-batang": {
+    "location": "Jl. Luar Batang V, Penjaringan",
+    "history": "Masjid tua di kampung pelabuhan berkaitan dengan sejarah dakwah Habib Husein Alaydrus dan tradisi ziarah di Jakarta Utara.",
+    "features": "Perhatikan gerbang dan susunan halaman terhadap jalur sempit kampung. Beri ruang bagi jamaah menuju ruang salat dan area ziarah.",
+    "walk": "Dari Pasar Ikan, arahkan perjalanan ke Jalan Luar Batang V. Jika menggunakan kendaraan, turun di tepi jalan yang tidak menutup akses warga.",
+    "photo": "Foto gerbang dari sisi yang tidak menghalangi jamaah. Minta izin sebelum memotret ruang dalam.",
+    "faq": {
+      "q": "Kapan sebaiknya datang untuk melihat bangunan?",
+      "a": "Pilih waktu di luar salat berjamaah dan ikuti arahan pengurus."
+    }
+  },
+  "pantjoran-tea-house": {
+    "location": "Jl. Pancoran No. 4–6",
+    "history": "Bangunan sudut bekas Apotheek Chung Hwa kini menjadi kedai teh dan pintu orientasi menuju koridor Glodok.",
+    "features": "Perhatikan fasad yang menghadap dua arah, papan nama kayu dan lentera di sudut jalan. Dari dalam, lihat cara teh disajikan jika memesan.",
+    "walk": "Dari Halte Glodok, cari sudut Jalan Pancoran. Setelah singgah, lanjut berjalan menuju Petak Enam atau gang pasar Petak Sembilan.",
+    "photo": "Ambil fasad dari sisi trotoar yang menampilkan sudut bangunan dan papan nama.",
+    "faq": {
+      "q": "Apakah cocok dijadikan titik awal jalan kaki?",
+      "a": "Ya. Letaknya di koridor Pancoran memudahkan perjalanan menuju pasar dan kelenteng."
+    }
+  }
+}

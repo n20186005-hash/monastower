@@ -1,0 +1,13 @@
+---
+import { operatorUrl } from '../data/visit';
+const { showRating = true } = Astro.props;
+---
+<aside class="mt-12 rounded-2xl border border-[var(--forest)]/10 bg-[var(--paper)] p-6 text-sm leading-7 text-[var(--muted)]">
+  <h2 class="font-display text-2xl text-[var(--forest)]">Informasi kunjungan Monas</h2>
+  <dl class="mt-4 space-y-3">
+    <div><dt class="font-bold">Lokasi</dt><dd>Lapangan Merdeka, Gambir, Jakarta Pusat · <a class="underline" href="https://maps.app.goo.gl/FG34Yr9Wqe4JmQ7FA">Google Maps</a></dd></div>
+    <div><dt class="font-bold">Pengelola</dt><dd><a class="underline" href={operatorUrl}>Unit Pengelola Kawasan Monas</a></dd></div>
+    {showRating && <div><dt class="font-bold">Ulasan</dt><dd>4,6 dari 122.610 ulasan di Google Maps, diperiksa 19 Oktober 2026.</dd></div>}
+    <div><dt class="font-bold">Transportasi</dt><dd>Gunakan Transjakarta menuju halte Monas dan pilih pintu yang aktif. Baca <a href="/transportasi/" class="underline">panduan transportasi</a> atau lanjutkan ke <a href="/sekitar/" class="underline">tempat wisata di sekitar Monas</a>.</dd></div>
+  </dl>
+</aside>

@@ -1,4 +1,5 @@
 ---
+import attractions from '../data/attractions.json';
 import ArticleLayout from '../layouts/ArticleLayout.astro';
 import TopicBody from '../components/TopicBody.astro';
 import { getTopic, topicSlugs } from '../data/topics';
@@ -11,6 +12,13 @@ export function getStaticPaths() {
 }
 
 const { topic } = Astro.props;
+const detailLinks: Record<string, string[]> = {
+  'masjid-istiqlal-dan-katedral-jakarta-wisata-religi': ['istiqlal', 'katedral'],
+  'museum-nasional-indonesia-gajah-dekat-monas': ['museum-nasional'],
+  'galeri-nasional-indonesia-seni-rupa': ['galeri-nasional'],
+  'taman-lapangan-banteng-aktivitas-akhir-pekan': ['lapangan-banteng'],
+};
+const places = attractions.filter((place) => detailLinks[topic.slug]?.includes(place.slug));
 ---
 
 <ArticleLayout
@@ -20,4 +28,10 @@ const { topic } = Astro.props;
   navLabel={topic.navLabel}
 >
   <TopicBody topic={topic} />
+  <p class="mt-10 text-sm font-bold text-[var(--red)]"><a href="/sekitar/">Jelajahi tempat wisata sekitar Monas ↗</a></p>
+  {places.length > 0 && (
+    <ul class="mt-4 space-y-2 text-sm font-bold text-[var(--red)]">
+      {places.map((place) => <li><a href={`/sekitar/${place.slug}/`}>Panduan {place.name} ↗</a></li>)}
+    </ul>
+  )}
 </ArticleLayout>
