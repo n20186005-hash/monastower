@@ -1,0 +1,193 @@
+{
+  "checkedOn": "2026-12-08",
+  "places": {
+    "bundaran-hi": {
+      "rating": 4.8,
+      "count": 9099,
+      "url": "https://www.google.com/maps/place/Bundaran+HI/@-6.1934332,106.8230128,597m/data=!3m1!1e3!4m10!1m2!2m1!1sBundaran+HI+Jakarta!3m6!1s0x2e69f5561518a139:0x2911f3a14f98eea7!8m2!3d-6.1949851!4d106.8230701!15sChNCdW5kYXJhbiBISSBKYWthcnRhWhUiE2J1bmRhcmFuIGhpIGpha2FydGGSARNoaXN0b3JpY2FsX2xhbmRtYXJrmgEkQ2hkRFNVaE5NRzluUzBWSlEwRm5TVU42YVRSZlRHNTNSUkFC4AEA-gEECAAQRw!16s%2Fg%2F11tnwffkgz!5m1!1e2"
+    },
+    "candra-naya": {
+      "rating": 4.6,
+      "count": 1031,
+      "url": "https://www.google.com/maps/place/Gedung+Candra+Naya/@-6.1473838,106.8151338,1194m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2e69f6086774201f:0x6cf9dd9e365ae9c8!8m2!3d-6.1473838!4d106.8151338!16s%2Fg%2F11c1p58hxk!5m1!1e2"
+    },
+    "dharma-bhakti": {
+      "rating": 4.7,
+      "count": 2723,
+      "url": "https://www.google.com/maps/place/Dharma+Bakti+Temple/@-6.1444647,106.8126422,1194m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2e69f606635629e7:0xd8eb61836bb8f2b5!8m2!3d-6.1444647!4d106.8126422!16s%2Fg%2F12372krs!5m1!1e2"
+    },
+    "galeri-nasional": {
+      "rating": 4.7,
+      "count": 10979,
+      "url": "https://www.google.com/maps/place/National+Gallery+of+Indonesia/@-6.1783479,106.8319643,1194m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2e69f432fb0c95a5:0x5a9cae96473931a8!8m2!3d-6.1783479!4d106.8319643!16s%2Fm%2F0qfpbqv!5m1!1e2"
+    },
+    "gedung-kesenian": {
+      "rating": 4.6,
+      "count": 3282,
+      "url": "https://www.google.com/maps/place/Jakarta+Art+Building/@-6.1665685,106.8344222,1194m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2e69f5cf535796fb:0x9c8882b635d18edc!8m2!3d-6.1665685!4d106.8344222!16s%2Fm%2F0h3s27c!5m1!1e2"
+    },
+    "gereja-santa-maria": {
+      "rating": 4.8,
+      "count": 1497,
+      "url": "https://www.google.com/maps/place/Catholic+Church+of+Santa+Maria+de+Fatima,+Toasebio/@-6.1438293,106.8119456,1194m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2e69f60680474f17:0xf88b1ece986ecf95!8m2!3d-6.1438293!4d106.8119456!16s%2Fg%2F1269nn2pg!5m1!1e2"
+    },
+    "gereja-sion": {
+      "rating": 4.6,
+      "count": 360,
+      "url": "https://www.google.com/maps/place/Sion+Church/@-6.1381264,106.8177903,1194m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2e6a1dff50b72f3f:0x6b6c1a3e29165716!8m2!3d-6.1381264!4d106.8177903!16s%2Fm%2F0dllysp!5m1!1e2"
+    },
+    "istiqlal": {
+      "rating": 4.8,
+      "count": 22318,
+      "url": "https://www.google.com/maps/place/Istiqlal+Mosque/@-6.1700167,106.8309518,1194m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2e69f5ce68b5e01d:0xcafaf042d5840c6c!8m2!3d-6.1700167!4d106.8309518!16zL20vMDRzam1q!5m1!1e2"
+    },
+    "jembatan-kota-intan": {
+      "rating": 4.4,
+      "count": 1947,
+      "url": "https://www.google.com/maps/place/Jembatan+Kota+Intan/@-6.1312362,106.8105526,1194m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2e6a1df9609fa091:0xebe202d2c666bf21!8m2!3d-6.1312362!4d106.8105526!16s%2Fg%2F11cmh5vrbw!5m1!1e2"
+    },
+    "kali-besar": {
+      "rating": 4.7,
+      "count": 31,
+      "url": "https://www.google.com/maps/place/Kali+Besar/@-6.1313783,106.8106006,4778m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2e6a1df95dbaabb9:0xd77b7d7bc4e249fe!8m2!3d-6.1313784!4d106.8106006!16s%2Fg%2F11cfty2yt!5m1!1e2"
+    },
+    "katedral": {
+      "rating": 4.8,
+      "count": 15683,
+      "url": "https://www.google.com/maps/place/Cathedral+of+Our+Lady+of+the+Assumption,+Jakarta/@-6.1692383,106.8333758,1194m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2e69f5cef86e21ad:0x3ecfda74692fc79!8m2!3d-6.1692383!4d106.8333758!16s%2Fm%2F02r7yts!5m1!1e2"
+    },
+    "lapangan-banteng": {
+      "rating": 4.7,
+      "count": 30926,
+      "url": "https://www.google.com/maps/place/Lapangan+Banteng+Park/@-6.170555,106.8350378,1194m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2e69f5cbff32cf03:0xc0f7ede65818fc6d!8m2!3d-6.170555!4d106.8350378!16s%2Fg%2F1hb_h2wc5!5m1!1e2"
+    },
+    "masjid-luar-batang": {
+      "rating": 4.8,
+      "count": 1154,
+      "url": "https://www.google.com/maps/place/Luar+Batang+Holy+Mosque/@-6.1238406,106.8066587,1194m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2e6a1de570431941:0x712477b90a66c76a!8m2!3d-6.1238406!4d106.8066587!16s%2Fg%2F11c6zkk_fh!5m1!1e2"
+    },
+    "menara-syahbandar": {
+      "rating": 4.7,
+      "count": 702,
+      "url": "https://www.google.com/maps/place/Museum+%22Oud+Uitkijkpos%22+Bahari,+Nautical+Museum/@-6.1274086,106.8090563,1194m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2e6a1d350cc5d2eb:0x2feb4f9f60a3003!8m2!3d-6.1274086!4d106.8090563!16s%2Fg%2F11ghs35wbt!5m1!1e2",
+      "listing": "Halaman Menara Syahbandar"
+    },
+    "museum-bahari": {
+      "rating": 4.5,
+      "count": 3584,
+      "url": "https://www.google.com/maps/place/Jakarta+Maritime+Museum/@-6.1267804,106.8081425,1194m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2e69f5e451849b79:0x9decbe492b2ded46!8m2!3d-6.1267804!4d106.8081425!16s%2Fm%2F09v54ky!5m1!1e2"
+    },
+    "museum-bi": {
+      "rating": 4.7,
+      "count": 11675,
+      "url": "https://www.google.com/maps/place/Museum+Bank+Indonesia/@-6.1372339,106.8128968,1194m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2e69f601eb6b390f:0x6dd4776b240168a3!8m2!3d-6.1372339!4d106.8128968!16s%2Fg%2F112yfv12s!5m1!1e2"
+    },
+    "museum-joang": {
+      "rating": 4.6,
+      "count": 1925,
+      "url": "https://www.google.com/maps/place/Gedung+Joang+'45/@-6.1861658,106.8364939,1194m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2e69f439e42506f1:0x5b47d4d83d25b9dd!8m2!3d-6.1861658!4d106.8364939!16s%2Fg%2F120yrqgp!5m1!1e2"
+    },
+    "museum-kebangkitan": {
+      "rating": 4.7,
+      "count": 2662,
+      "url": "https://www.google.com/maps/place/Kebangkitan+Nasional+Museum/@-6.178692,106.8380024,1194m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2e69f434569482cb:0xf63185f968d128ab!8m2!3d-6.178692!4d106.8380024!16s%2Fm%2F04drtbj!5m1!1e2"
+    },
+    "museum-mandiri": {
+      "rating": 4.7,
+      "count": 2972,
+      "url": "https://www.google.com/maps/place/Museum+Mandiri/@-6.1380127,106.8134951,1194m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2e69f601907b7e9b:0x8b5da2cbdd9a964!8m2!3d-6.1380127!4d106.8134951!16s%2Fm%2F0r4mnv1!5m1!1e2"
+    },
+    "museum-nasional": {
+      "rating": 4.7,
+      "count": 21225,
+      "url": "https://www.google.com/maps/place/National+Museum+of+Indonesia/@-6.1764703,106.8218125,1194m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2e69f5d4b571f28b:0xa41541566f6058ed!8m2!3d-6.1764703!4d106.8218125!16s%2Fm%2F027vccr!5m1!1e2"
+    },
+    "museum-sejarah": {
+      "rating": 4.6,
+      "count": 22944,
+      "url": "https://www.google.com/maps/place/Jakarta+History+Museum/@-6.1351828,106.8133498,1194m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2e6a1dff4292a57d:0x12f0032d678c0745!8m2!3d-6.1351828!4d106.8133498!16s%2Fm%2F05b1p21!5m1!1e2"
+    },
+    "museum-senirupa": {
+      "rating": 4.5,
+      "count": 3969,
+      "url": "https://www.google.com/maps/place/Museum+of+Fine+Art+and+Ceramics/@-6.1342598,106.814552,1194m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2e6a1dff428f242d:0x3ebe306f6e4f4a6b!8m2!3d-6.1342598!4d106.814552!16s%2Fm%2F09v74pc!5m1!1e2"
+    },
+    "museum-sumpah-pemuda": {
+      "rating": 4.7,
+      "count": 1348,
+      "url": "https://www.google.com/maps/place/Museum+Sumpah+Pemuda/@-6.1838405,106.8430468,1194m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2e69f448497eae29:0x6f890df278af3c65!8m2!3d-6.1838405!4d106.8430468!16s%2Fg%2F120qwcwd!5m1!1e2"
+    },
+    "museum-tekstil": {
+      "rating": 4.5,
+      "count": 3259,
+      "url": "https://www.google.com/maps/place/Museum+of+Textile/@-6.1882364,106.809659,1194m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2e69f69b22a0585d:0xdc276556f2689b10!8m2!3d-6.1882364!4d106.809659!16s%2Fm%2F09v8mnv!5m1!1e2"
+    },
+    "museum-thamrin": {
+      "rating": 4.6,
+      "count": 972,
+      "url": "https://www.google.com/maps/place/Museum+MH.+Thamrin/@-6.194015,106.8456889,1194m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2e69f441a1426bfb:0x280b1e02323d46d0!8m2!3d-6.194015!4d106.8456889!16s%2Fg%2F1218f644!5m1!1e2"
+    },
+    "museum-wayang": {
+      "rating": 4.5,
+      "count": 5258,
+      "url": "https://www.google.com/maps/place/Wayang+Museum/@-6.1349287,106.8123108,1194m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2e6a1dff48f259ff:0xfeb6bfd7e15db853!8m2!3d-6.1349287!4d106.8123108!16s%2Fm%2F09v3972!5m1!1e2"
+    },
+    "pantjoran-tea-house": {
+      "rating": 4.5,
+      "count": 2661,
+      "url": "https://www.google.com/maps/place/Pantjoran+Tea+House/@-6.1423025,106.8146341,1194m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2e69f60699ba04a7:0xb7f2d64c6f50a7a9!8m2!3d-6.1423025!4d106.8146341!16s%2Fg%2F11c1tsyf9j!5m1!1e2"
+    },
+    "pasar-baru": {
+      "rating": 4.6,
+      "count": 32,
+      "url": "https://www.google.com/maps/place/Jalan+Pasar+Baru/@-6.1655918,106.8346877,1194m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2e69f5d564880049:0x9cdd836665cafc3f!8m2!3d-6.1655918!4d106.8346877!16s%2Fg%2F11s4tvrv_0!5m1!1e2",
+      "listing": "Jalan Pasar Baru"
+    },
+    "petak-enam": {
+      "rating": 4.6,
+      "count": 3658,
+      "url": "https://www.google.com/maps/place/Petak+Enam/@-6.1414235,106.8124797,1194m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2e69f7520db5bad7:0x699e6938bce15fab!8m2!3d-6.1414235!4d106.8124797!16s%2Fg%2F11lq2vhcd7!5m1!1e2"
+    },
+    "sarinah": {
+      "rating": 4.7,
+      "count": 13149,
+      "url": "https://www.google.com/maps/place/Sarinah/@-6.1873954,106.8238375,1194m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2e69f425e1c6c42d:0x3cac8e963b2e37f7!8m2!3d-6.1873954!4d106.8238375!16s%2Fg%2F122vlr4b!5m1!1e2"
+    },
+    "stasiun-jakarta-kota": {
+      "rating": 4.7,
+      "count": 1027,
+      "url": "https://www.google.com/maps/place/Stasiun+Jakarta+Kota/@-6.1380895,106.8147489,1194m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2e69f7fcf25ed577:0x7a60259cf5df486c!8m2!3d-6.1380895!4d106.8147489!16s%2Fg%2F11ks6mbgtm!5m1!1e2"
+    },
+    "sunda-kelapa": {
+      "rating": 4.3,
+      "count": 623,
+      "url": "https://www.google.com/maps/place/Pelabuhan+Sunda+Klp./@-6.1220659,106.8075136,2389m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2e6a1dfb221d49b9:0x9cda85f4cf523a3d!8m2!3d-6.1220575!4d106.8085808!16s%2Fg%2F1hm2xn557!5m1!1e2"
+    },
+    "taman-fatahillah": {
+      "rating": 4.6,
+      "count": 30020,
+      "url": "https://www.google.com/maps/place/Taman+Fatahillah/@-6.134669,106.8132041,1194m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2e6a1dff3f8f5fed:0xf2536e698fceab32!8m2!3d-6.134669!4d106.8132041!16s%2Fg%2F11bvvyzv1l!5m1!1e2"
+    },
+    "taman-ismail-marzuki": {
+      "rating": 4.6,
+      "count": 29042,
+      "url": "https://www.google.com/maps/place/Taman+Ismail+Marzuki+(TIM)/@-6.1903164,106.8385378,1194m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2e69f4392e3b5a1b:0xeb14a935dca46518!8m2!3d-6.1903164!4d106.8385378!16s%2Fm%2F0h3wm55!5m1!1e2"
+    },
+    "taman-menteng": {
+      "rating": 4.5,
+      "count": 21455,
+      "url": "https://www.google.com/maps/place/Menteng+Park/@-6.1985328,106.8287453,1194m/data=!3m1!1e3!4m10!1m2!2m1!1sTaman+Menteng+Jakarta!3m6!1s0x2e69f422b00ee429:0xa28d5c5a0efbe12e!8m2!3d-6.1964087!4d106.8293106!15sChVUYW1hbiBNZW50ZW5nIEpha2FydGFaFyIVdGFtYW4gbWVudGVuZyBqYWthcnRhkgEJY2l0eV9wYXJrmgFEQ2k5RFFVbFJRVU52WkVOb2RIbGpSamx2VDJ4S1ZWbDZSVEprYlhkMFdtdGFhMVpxV2xoamVsVjNWbXBLTkZkdFl4QULgAQD6AQQIABBI!16s%2Fg%2F11byz6zj8g!5m1!1e2"
+    },
+    "taman-suropati": {
+      "rating": 4.7,
+      "count": 22557,
+      "url": "https://www.google.com/maps/place/Suropati+Park/@-6.199387,106.8326333,1194m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2e69f416e4052ef9:0x8b3359cdbfba5a81!8m2!3d-6.199387!4d106.8326333!16s%2Fg%2F120z1syk!5m1!1e2"
+    },
+    "toko-merah": {
+      "rating": 4.6,
+      "count": 3641,
+      "url": "https://www.google.com/maps/place/Toko+Merah/@-6.1359299,106.8112847,1194m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2e6a1df917379c0b:0x41b380b337b59118!8m2!3d-6.1359299!4d106.8112847!16s%2Fm%2F0kbj6xx!5m1!1e2"
+    }
+  },
+  "proclamationPark": "https://www.google.com/maps/place/Taman+Proklamator/@-6.2032463,106.846814,1194m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2e69f46c25499983:0x865de36846fb5edb!8m2!3d-6.2032463!4d106.846814!16s%2Fg%2F122dm0x9!5m1!1e2"
+}

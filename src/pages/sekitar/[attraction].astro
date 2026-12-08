@@ -1,5 +1,6 @@
 ---
 import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import mapsReviews from '../../data/attraction-maps-reviews.json';
 import practical from '../../data/attraction-practical.json';
 import editorial from '../../data/attraction-editorial.json';
 import { management } from '../../data/attraction-management';
@@ -39,8 +40,22 @@ const city = ['Kota Tua', 'Glodok', 'Taman Sari'].includes(place.area) || place.
   : place.area === 'Penjaringan' ? 'Jakarta Utara' : 'Jakarta Pusat';
 const location = visit?.address ?? `${details.location}, ${city}`;
 const query = encodeURIComponent(`${place.name}, ${location}, DKI Jakarta`);
-const map = `https://www.google.com/maps/search/?api=1&query=${query}`;
-const directions = `https://www.google.com/maps/dir/?api=1&origin=Monumen+Nasional+Jakarta&destination=${query}`;
+interface MapsReview {
+  rating: number;
+  count: number;
+  url: string;
+  listing?: string;
+}
+const mapsReview: MapsReview | undefined = (mapsReviews.places as Record<string, MapsReview>)[place.slug];
+const parkAccess = place.slug === 'tugu-proklamasi' ? mapsReviews.proclamationPark : undefined;
+const map = mapsReview?.url ?? parkAccess ?? `https://www.google.com/maps/search/?api=1&query=${query}`;
+const formatScore = new Intl.NumberFormat('id-ID', { minimumFractionDigits: 1 });
+const formatCount = new Intl.NumberFormat('id-ID');
+const reviewDate = new Intl.DateTimeFormat('id-ID', { dateStyle: 'long', timeZone: 'UTC' })
+  .format(new Date(mapsReviews.checkedOn));
+const destination = parkAccess ? encodeURIComponent('Taman Proklamator, Pegangsaan, Jakarta Pusat') : query;
+const directions = `https://www.google.com/maps/dir/?api=1&origin=Monumen+Nasional+Jakarta&destination=${destination}`;
+const mapLabel = parkAccess ? 'Buka peta akses melalui Taman Proklamator' : `Buka peta ${place.name}`;
 const transit = place.slug === 'museum-tekstil'
   ? 'Dari Monas, arahkan perjalanan ke Jalan KS Tubun di sisi barat kawasan Tanah Abang. Turun di depan museum atau sambung dengan kendaraan dari Stasiun Tanah Abang.'
   : city === 'Jakarta Barat'
@@ -83,11 +98,13 @@ const image = place.image;
     <p class="eyebrow text-[var(--red)]">{place.kind} · {place.area}</p>
     <h1 class="mt-4 font-display text-4xl leading-[1.05] sm:text-5xl">{place.name}</h1>
     <p class="mt-6 text-lg leading-8 text-[var(--muted)]">{plan.entrance} · {place.area}</p>
-    {visit?.rating
+    {mapsReview
+      ? <p class="mt-3 text-sm"><strong>{formatScore.format(mapsReview.rating)}/5</strong> dari {formatCount.format(mapsReview.count)} ulasan{mapsReview.listing && ` untuk ${mapsReview.listing}`} · <a class="underline" href={map}>Google Maps</a>, dilihat {reviewDate}</p>
+      : visit?.rating
       ? <p class="mt-3 text-sm">{visit.rating} · <a class="underline" href={reviewSource}>Ringkasan Google Maps via Do Try Visit</a>, 8 Desember 2026</p>
-      : <p class="mt-3 text-sm"><a href={map} class="underline">Baca ulasan {place.name} di Google Maps</a></p>}
+      : !parkAccess && <p class="mt-3 text-sm"><a href={map} class="underline">Baca ulasan {place.name} di Google Maps</a></p>}
     <p class="mt-3 text-sm">{visit?.hours ?? `Saran waktu kunjungan: ${plan.duration} di lokasi.`}</p>
-    <a href={map} class="mt-4 inline-block font-bold text-[var(--red)]">Buka peta {place.name} ↗</a>
+    <a href={map} class="mt-4 inline-block font-bold text-[var(--red)]">{mapLabel} ↗</a>
   </header>
 
   <section class="mt-10">
@@ -168,7 +185,11 @@ const image = place.image;
 
   <section class="mt-12">
     <h2 class="font-display text-3xl">Ulasan pengunjung</h2>
-    <p class="mt-4 leading-7 text-[var(--muted)]">Lihat ulasan terbaru untuk {place.name} di <a class="underline" href={map}>Google Maps</a>.</p>
+    <p class="mt-4 leading-7 text-[var(--muted)]">
+      {parkAccess
+        ? <>Lihat <a class="underline" href={map}>foto kawasan Taman Proklamator</a> untuk mengenali pelataran dan akses menuju tugu.</>
+        : <>Lihat ulasan terbaru untuk {mapsReview?.listing ?? place.name} di <a class="underline" href={map}>Google Maps</a>.</>}
+    </p>
   </section>
 
   <section class="mt-12 rounded-2xl border border-[var(--forest)]/10 bg-[var(--paper)] p-6">
@@ -176,7 +197,7 @@ const image = place.image;
     <p class="mt-4 leading-7">{location}</p>
     <p class="mt-1 text-sm text-[var(--muted)]">Titik tujuan: {plan.entrance}</p>
     <div class="mt-4 flex flex-wrap gap-x-6 gap-y-2 font-bold text-[var(--red)]">
-      <a href={map}>Buka peta {place.name} ↗</a>
+      <a href={map}>{mapLabel} ↗</a>
       <a href={directions}>Petunjuk arah ke {place.name} ↗</a>
     </div>
   </section>
