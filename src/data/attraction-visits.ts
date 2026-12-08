@@ -26,6 +26,45 @@ export const visits: Record<string, VisitDetails> = {
     price: 'Tiket reguler dewasa Rp50.000, pelajar Rp25.000, warga negara asing Rp150.000, pemegang KITAS Rp50.000.',
     source: 'https://gni.kemenbud.go.id/kunjungi-kami',
   },
+  'lapangan-banteng': {
+    hours: 'Senin–Jumat 06.00–20.00 WIB, Sabtu–Minggu 06.00–21.00 WIB.',
+    price: 'Gratis untuk masuk taman.',
+    source: 'https://enjoy.jakarta.go.id/article/taman-lapangan-banteng',
+  },
+  'taman-ismail-marzuki': {
+    hours: 'Kawasan buka setiap hari 08.00–22.00 WIB. Ruang pamer, perpustakaan, dan pertunjukan mengikuti agenda masing-masing.',
+    price: 'Masuk kawasan gratis. Tiket pertunjukan dan program berbayar dijual oleh penyelenggara.',
+    source: 'https://enjoy.jakarta.go.id/article/taman-ismail-marzuki-pusat-seni-budaya-dan-kreativitas',
+  },
+  'museum-sumpah-pemuda': {
+    hours: 'Selasa–Kamis dan Sabtu–Minggu 08.00–16.00 WIB, Jumat 08.00–16.30 WIB. Senin dan hari libur besar tutup.',
+    price: 'Dewasa di atas 12 tahun Rp5.000, anak usia 3–12 tahun Rp3.000, pengunjung asing Rp25.000.',
+    source: 'https://muspada.kemenbud.go.id/kunjungan-tiket/',
+  },
+  'museum-kebangkitan': {
+    hours: 'Selasa–Sabtu 08.00–15.30 WIB, Minggu 08.30–15.30 WIB. Senin tutup.',
+    price: 'Direktori Kementerian Kebudayaan mencantumkan tiket Rp2.000.',
+    source: 'https://museum.kemenbud.go.id/museum/profile/museum%2Bkebangkitan%2Bnasional',
+  },
+  'museum-joang': {
+    hours: 'Selasa–Minggu 08.00–16.00 WIB.',
+    source: 'https://mitramuseumjakarta.id/joang',
+  },
+  'museum-bahari': {
+    hours: 'Selasa–Minggu 08.00–17.00 WIB.',
+    source: 'https://mitramuseumjakarta.id/bahari',
+  },
+  'museum-thamrin': {
+    address: 'Jl. Kenari II No. 15, Jakarta Pusat',
+    hours: 'Selasa–Minggu 09.00–16.00 WIB.',
+    source: 'https://www.mitramuseumjakarta.id/mh-thamrin',
+  },
+  'museum-tekstil': {
+    address: 'Jl. KS Tubun No. 2–4, Jakarta Barat',
+    hours: 'Selasa–Minggu 09.00–16.00 WIB.',
+    price: 'Tiket museum dan sesi membatik dilayani terpisah. Tanyakan biaya lokakarya saat memilih sesi.',
+    source: 'https://mitramuseumjakarta.id/tekstil',
+  },
   'pantjoran-tea-house': {
     address: 'Jl. Pancoran No. 4–6, Glodok, Jakarta Barat',
     source: 'https://enjoy.jakarta.go.id/article/pantjoran-tea-house',

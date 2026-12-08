@@ -1,31 +1,49 @@
 ---
 import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import practical from '../../data/attraction-practical.json';
 import editorial from '../../data/attraction-editorial.json';
 import { management } from '../../data/attraction-management';
 import attractions from '../../data/attractions.json';
 import { reviewSource, visits } from '../../data/attraction-visits';
 
-export function getStaticPaths() {
+export function getStaticPaths(): { params: { attraction: string }; props: { place: Place } }[] {
   return attractions.map((place) => ({
     params: { attraction: place.slug },
     props: { place },
   }));
 }
 
-const { place } = Astro.props;
+interface Place {
+  slug: string;
+  name: string;
+  area: string;
+  kind: string;
+  manager: string;
+  official: string;
+  summary: string;
+  tip: string;
+  source: string;
+  image?: string;
+  photoCredit?: string;
+}
+
+const { place }: { place: Place } = Astro.props;
 const visit = visits[place.slug];
 const details = editorial[place.slug as keyof typeof editorial];
+const plan = practical[place.slug as keyof typeof practical];
 const operator = management[place.slug];
 const managerName = operator?.name ?? place.manager;
 const managerSource = operator?.source ?? place.official;
-const city = ['Kota Tua', 'Glodok', 'Taman Sari'].includes(place.area)
+const city = ['Kota Tua', 'Glodok', 'Taman Sari'].includes(place.area) || place.slug === 'museum-tekstil'
   ? 'Jakarta Barat'
   : place.area === 'Penjaringan' ? 'Jakarta Utara' : 'Jakarta Pusat';
 const location = visit?.address ?? `${details.location}, ${city}`;
 const query = encodeURIComponent(`${place.name}, ${location}, DKI Jakarta`);
 const map = `https://www.google.com/maps/search/?api=1&query=${query}`;
 const directions = `https://www.google.com/maps/dir/?api=1&origin=Monumen+Nasional+Jakarta&destination=${query}`;
-const transit = city === 'Jakarta Barat'
+const transit = place.slug === 'museum-tekstil'
+  ? 'Dari Monas, arahkan perjalanan ke Jalan KS Tubun di sisi barat kawasan Tanah Abang. Turun di depan museum atau sambung dengan kendaraan dari Stasiun Tanah Abang.'
+  : city === 'Jakarta Barat'
   ? 'Dari Monas, pilih angkutan menuju Stasiun Jakarta Kota atau halte Transjakarta terdekat dari tujuan. Untuk Glodok, cek rute jalan kaki dari halte Glodok.'
   : city === 'Jakarta Utara'
     ? 'Dari Monas, arahkan perjalanan ke Pasar Ikan atau Sunda Kelapa. Jika turun di Jakarta Kota, lanjutkan dengan kendaraan menuju pin tujuan.'
@@ -36,24 +54,50 @@ const hours = visit?.hours ?? (place.kind === 'Museum' || place.kind === 'Galeri
   ? 'Pilih hari kunjungan setelah melihat agenda dan jam penerimaan pengunjung.'
   : 'Rencanakan kunjungan siang hari. Ikuti jadwal akses di pintu masuk.');
 const price = visit?.price ?? 'Cek tarif di loket atau kanal pengelola sebelum membeli tiket kegiatan atau akses ruang dalam.';
+const lodging = place.slug === 'museum-tekstil'
+  ? 'Cari penginapan di Tanah Abang untuk memulai dari KS Tubun. Kawasan Thamrin memberi akses yang lebih praktis jika jadwal berikutnya mengikuti MRT.'
+  : city === 'Jakarta Utara'
+  ? 'Cari penginapan dekat Stasiun Jakarta Kota atau Mangga Dua untuk memulai perjalanan ke Pasar Ikan pada pagi hari. Gunakan kendaraan untuk ruas terakhir ke pelabuhan.'
+  : city === 'Jakarta Barat'
+    ? 'Pilih penginapan dekat Glodok jika ingin makan dan berjalan di Pecinan pada pagi hari. Pilih sekitar Stasiun Jakarta Kota jika prioritasnya museum Kota Tua dan perjalanan KRL.'
+    : place.area === 'Menteng' || place.area === 'Cikini'
+      ? 'Cari penginapan di Cikini atau Gondangdia untuk kunjungan di Menteng. Jika jadwal berikutnya mengikuti MRT, pilih koridor Thamrin dekat Bundaran HI.'
+      : 'Pilih penginapan di Gambir untuk memulai dari Monas atau di sekitar Juanda untuk menggabungkan kawasan Katedral, Istiqlal, dan Pasar Baru.';
 const faqs = [
   { q: `Di mana ${place.name}?`, a: location },
   { q: `Bagaimana menuju ${place.name} dari Monas?`, a: transit },
   details.faq,
+  plan.faq,
+  { q: 'Berapa lama waktu yang perlu disiapkan?', a: `Alokasikan ${plan.duration}, di luar perjalanan dari Monas. Sisakan waktu untuk antrean bila datang bersama rombongan.` },
+  { q: 'Dari mana mengambil foto pertama?', a: details.photo },
   { q: 'Dari mana mulai berjalan?', a: details.walk },
   { q: 'Kapan waktu berkunjung?', a: hours },
   { q: 'Bagaimana mengetahui biaya masuk?', a: price },
 ];
-const photoCredit = 'photoCredit' in place && typeof place.photoCredit === 'string' ? place.photoCredit : place.source;
-const image = 'image' in place && typeof place.image === 'string' ? place.image : undefined;
+const photoCredit = place.photoCredit ?? place.source;
+const image = place.image;
 ---
 
 <ArticleLayout title={`${place.name} Jakarta – Akses dan Panduan Kunjungan`} description={place.summary} navLabel={place.name} image={image} imageAlt={place.name} useDefaultImage={false}>
-  <p class="eyebrow text-[var(--red)]">{place.kind} · {place.area}</p>
-  <h1 class="mt-4 font-display text-4xl leading-[1.05] sm:text-5xl">{place.name}</h1>
-  <p class="mt-6 text-lg leading-8 text-[var(--muted)]">{place.summary}</p>
-  <a href={map} class="mt-4 inline-block font-bold text-[var(--red)]">Buka peta {place.name} ↗</a>
-  {visit?.rating && <p class="mt-3 text-sm">{visit.rating} · <a class="underline" href={reviewSource}>Ringkasan Google Maps via Do Try Visit</a>, 8 Desember 2026</p>}
+  <header>
+    <p class="eyebrow text-[var(--red)]">{place.kind} · {place.area}</p>
+    <h1 class="mt-4 font-display text-4xl leading-[1.05] sm:text-5xl">{place.name}</h1>
+    <p class="mt-6 text-lg leading-8 text-[var(--muted)]">{plan.entrance} · {place.area}</p>
+    {visit?.rating
+      ? <p class="mt-3 text-sm">{visit.rating} · <a class="underline" href={reviewSource}>Ringkasan Google Maps via Do Try Visit</a>, 8 Desember 2026</p>
+      : <p class="mt-3 text-sm"><a href={map} class="underline">Baca ulasan {place.name} di Google Maps</a></p>}
+    <p class="mt-3 text-sm">{visit?.hours ?? `Saran waktu kunjungan: ${plan.duration} di lokasi.`}</p>
+    <a href={map} class="mt-4 inline-block font-bold text-[var(--red)]">Buka peta {place.name} ↗</a>
+  </header>
+
+  <section class="mt-10">
+    <h2 class="font-display text-3xl">Jelajahi {place.name}</h2>
+    <p class="mt-4 leading-7 text-[var(--muted)]">{place.summary}</p>
+    <h3 class="mt-6 font-display text-2xl">Saran kunjungan</h3>
+    <p class="mt-3 leading-7 text-[var(--muted)]">{place.tip} Alokasikan {plan.duration} di lokasi, di luar perjalanan dan antrean.</p>
+    <h3 class="mt-6 font-display text-2xl">Ciri khas tempat</h3>
+    <p class="mt-3 leading-7 text-[var(--muted)]">{details.features}</p>
+  </section>
 
   <section class="mt-8 rounded-2xl border border-[var(--forest)]/10 bg-[var(--paper)] p-6" aria-labelledby="tentang">
     <h2 id="tentang" class="font-display text-2xl">Tentang {place.name}</h2>
@@ -62,18 +106,7 @@ const image = 'image' in place && typeof place.image === 'string' ? place.image 
     ) : (
       <p class="mt-4 text-sm leading-7">Untuk akses ruang dalam atau kegiatan di lokasi, ikuti arahan petugas dan papan informasi di pintu masuk.</p>
     )}
-    <p class="mt-3 text-sm leading-7 text-[var(--muted)]">{details.history}</p>
-  </section>
-
-  <section class="mt-8 rounded-2xl border border-[var(--forest)]/10 bg-[var(--paper)] p-6">
-    <h2 class="font-display text-2xl">Informasi dasar</h2>
-    <dl class="mt-4 space-y-3 text-sm leading-6">
-      <div><dt class="font-bold">Lokasi</dt><dd>{location}</dd></div>
-      <div><dt class="font-bold">Jenis tempat</dt><dd>{place.kind}</dd></div>
-      <div><dt class="font-bold">Jam kunjungan</dt><dd>{hours}</dd></div>
-      <div><dt class="font-bold">Tiket</dt><dd>{price}</dd></div>
-    </dl>
-    {(visit?.hours || visit?.price) && <a href={visit.source} class="mt-4 inline-block text-sm font-bold text-[var(--red)]">Sumber informasi kunjungan ↗</a>}
+    <p class="mt-3 text-sm leading-7 text-[var(--muted)]">{place.name} berada di {location}. Mulai kunjungan dari {plan.entrance}.</p>
   </section>
 
   {image && <figure class="mt-8">
@@ -81,36 +114,83 @@ const image = 'image' in place && typeof place.image === 'string' ? place.image 
     <figcaption class="mt-2 text-xs text-[var(--muted)]"><a class="underline" href={photoCredit}>Sumber foto dan keterangan gambar</a></figcaption>
   </figure>}
 
-  <h2 class="mt-12 font-display text-3xl">Arsitektur dan hal yang perlu diperhatikan</h2>
-  <p class="mt-4 leading-7 text-[var(--muted)]">{details.features}</p>
-
-  <h2 class="mt-12 font-display text-3xl">Transportasi dari Monas</h2>
-  <p class="mt-4 leading-7 text-[var(--muted)]">{transit}</p>
-  <a href={directions} class="mt-3 inline-block font-bold text-[var(--red)]">Petunjuk arah ke {place.name} ↗</a>
-
-  <h2 class="mt-12 font-display text-3xl">Rute jalan kaki</h2>
-  <p class="mt-4 leading-7 text-[var(--muted)]">{details.walk}</p>
-
-  <h2 class="mt-12 font-display text-3xl">Sudut foto</h2>
-  <p class="mt-4 leading-7 text-[var(--muted)]">{details.photo}</p>
-
-  <h2 class="mt-12 font-display text-3xl">Saran kunjungan</h2>
-  <p class="mt-4 leading-7 text-[var(--muted)]">{place.tip}</p>
-
-  <h2 class="mt-12 font-display text-3xl">Ulasan pengunjung</h2>
-  <p class="mt-4 leading-7 text-[var(--muted)]">Lihat ulasan terbaru untuk {place.name} di <a class="underline" href={map}>Google Maps</a>.</p>
-  <p class="mt-4 text-sm"><a class="underline" href={place.source}>Latar belakang tempat</a>{place.official && <> · <a class="underline" href={place.official}>Situs pengelola</a></>}</p>
+  <section class="mt-10">
+    <h2 class="font-display text-3xl">Informasi dasar</h2>
+    <dl class="mt-4 divide-y divide-[var(--forest)]/10 rounded-2xl border border-[var(--forest)]/10 bg-[var(--paper)] px-5 text-sm leading-6">
+      {[
+        ['Alamat', location],
+        ['Jenis tempat', place.kind],
+        ['Kawasan', `${place.area}, ${city}`],
+        ['Pintu atau titik mulai', plan.entrance],
+        ['Acuan transportasi', plan.transit],
+        ['Durasi yang disarankan', plan.duration],
+        ...(managerName ? [['Pengelola', managerName]] : []),
+      ].map(([label, value]) => (
+        <div class="grid gap-1 py-3 sm:grid-cols-[1fr_2fr] sm:gap-4">
+          <dt class="font-bold">{label}</dt><dd>{value}</dd>
+        </div>
+      ))}
+    </dl>
+    <h3 class="mt-7 font-display text-2xl">Jam buka dan waktu berkunjung</h3>
+    <p class="mt-3 leading-7 text-[var(--muted)]">{hours}</p>
+    <h3 class="mt-7 font-display text-2xl">Tiket dan biaya</h3>
+    <p class="mt-3 leading-7 text-[var(--muted)]">{price}</p>
+    {(visit?.hours || visit?.price) && <a href={visit.source} class="mt-4 inline-block text-sm font-bold text-[var(--red)]">Sumber informasi kunjungan ↗</a>}
+  </section>
 
   <section class="mt-12">
-    <h2 class="font-display text-3xl">Lanjutkan perjalanan</h2>
-    <ul class="mt-4 space-y-2 text-sm font-bold text-[var(--red)]">
-      {nearby.map((other) => <li><a href={`/sekitar/${other.slug}/`}>{other.name}</a></li>)}
-      <li><a href="/sekitar/">Semua tempat di sekitar Monas</a></li>
-    </ul>
+    <h2 class="font-display text-3xl">Transportasi dari Monas</h2>
+    <p class="mt-4 leading-7 text-[var(--muted)]">{transit} Untuk ruas terakhir, gunakan {plan.transit} sebagai patokan dan arahkan perjalanan ke {plan.entrance}.</p>
+  </section>
+
+  <section class="mt-12">
+    <h2 class="font-display text-3xl">Sejarah, arsitektur, dan pengalaman di lokasi</h2>
+    <p class="mt-4 leading-7 text-[var(--muted)]">{details.history}</p>
+    <p class="mt-4 text-sm"><a class="underline" href={place.source}>Latar belakang tempat</a>{place.official && <> · <a class="underline" href={place.official}>Situs pengelola</a></>}</p>
+  </section>
+
+  <section class="mt-12">
+    <h2 class="font-display text-3xl">Rute jalan kaki</h2>
+    <p class="mt-4 leading-7 text-[var(--muted)]">{details.walk}</p>
+    <ol class="mt-5 list-decimal space-y-3 pl-6 leading-7 marker:font-bold marker:text-[var(--red)]">
+      {plan.route.map((step) => <li class="pl-2">{step}</li>)}
+    </ol>
+  </section>
+
+  <section class="mt-12">
+    <h2 class="font-display text-3xl">Sebelum berkunjung</h2>
+    <p class="mt-4 leading-7 text-[var(--muted)]">{plan.rules}</p>
+    <h3 class="mt-7 font-display text-2xl">Sudut foto</h3>
+    <p class="mt-3 leading-7 text-[var(--muted)]">{details.photo}</p>
+    <h3 class="mt-7 font-display text-2xl">Saran menginap</h3>
+    <p class="mt-3 leading-7 text-[var(--muted)]">{lodging}</p>
+  </section>
+
+  <section class="mt-12">
+    <h2 class="font-display text-3xl">Ulasan pengunjung</h2>
+    <p class="mt-4 leading-7 text-[var(--muted)]">Lihat ulasan terbaru untuk {place.name} di <a class="underline" href={map}>Google Maps</a>.</p>
+  </section>
+
+  <section class="mt-12 rounded-2xl border border-[var(--forest)]/10 bg-[var(--paper)] p-6">
+    <h2 class="font-display text-3xl">Alamat, peta, dan petunjuk arah</h2>
+    <p class="mt-4 leading-7">{location}</p>
+    <p class="mt-1 text-sm text-[var(--muted)]">Titik tujuan: {plan.entrance}</p>
+    <div class="mt-4 flex flex-wrap gap-x-6 gap-y-2 font-bold text-[var(--red)]">
+      <a href={map}>Buka peta {place.name} ↗</a>
+      <a href={directions}>Petunjuk arah ke {place.name} ↗</a>
+    </div>
   </section>
 
   <section class="mt-12 space-y-4">
     <h2 class="font-display text-3xl">Pertanyaan tentang kunjungan</h2>
     {faqs.map(({ q, a }) => <details class="border-b border-[var(--forest)]/10 pb-3"><summary class="cursor-pointer font-bold">{q}</summary><p class="mt-2 text-sm leading-7">{a}</p></details>)}
+  </section>
+
+  <section class="mt-12">
+    <h2 class="font-display text-3xl">Tempat wisata lain di sekitar Monas</h2>
+    <ul class="mt-4 space-y-2 text-sm font-bold text-[var(--red)]">
+      {nearby.map((other) => <li><a href={`/sekitar/${other.slug}/`}>{other.name}</a></li>)}
+      <li><a href="/sekitar/">Semua tempat di sekitar Monas</a></li>
+    </ul>
   </section>
 </ArticleLayout>

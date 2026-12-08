@@ -1,0 +1,572 @@
+{
+  "istiqlal": {
+    "duration": "45–60 menit",
+    "entrance": "Gerbang tamu di sisi Jalan Katedral",
+    "transit": "Halte atau Stasiun Juanda",
+    "route": [
+      "Tanyakan jalur pengunjung di gerbang.",
+      "Lihat serambi dan kubah dari bagian yang dibuka untuk tamu.",
+      "Keluar ke Jalan Katedral dan lanjutkan ke gereja melalui penyeberangan."
+    ],
+    "rules": "Kenakan pakaian sopan yang menutup bahu dan lutut. Sisakan waktu untuk pemeriksaan di pintu dan beri jalan bagi jamaah.",
+    "faq": {
+      "q": "Perlu menggabungkannya dengan Katedral?",
+      "a": "Keduanya berhadapan. Lihat jadwal ibadah masing-masing sebelum menentukan tempat yang dikunjungi dahulu."
+    }
+  },
+  "katedral": {
+    "duration": "30–45 menit",
+    "entrance": "Pintu utama di Jalan Katedral",
+    "transit": "Halte atau Stasiun Juanda",
+    "route": [
+      "Lihat kedua menara dari depan gerbang.",
+      "Amati kaca patri dari ruang yang dibuka bagi tamu.",
+      "Keluar ke Jalan Katedral dan lanjutkan ke Lapangan Banteng."
+    ],
+    "rules": "Pelankan suara dan simpan kamera saat misa berlangsung.",
+    "faq": {
+      "q": "Bisakah melihat fasad di luar jadwal tur?",
+      "a": "Fasad terlihat dari trotoar Jalan Katedral."
+    }
+  },
+  "museum-nasional": {
+    "duration": "90–120 menit",
+    "entrance": "Loket di Medan Merdeka Barat",
+    "transit": "Halte Monas",
+    "route": [
+      "Gunakan arca gajah sebagai penanda pendekatan dari Medan Merdeka Barat.",
+      "Pilih ruang arca atau tekstil untuk kunjungan pertama.",
+      "Akhiri dengan membaca asal dua atau tiga benda sebelum kembali ke lobi."
+    ],
+    "rules": "Pisahkan waktu antrean dari waktu melihat koleksi. Ikuti tanda fotografi pada tiap ruang.",
+    "faq": {
+      "q": "Bagaimana mengatur kunjungan satu jam?",
+      "a": "Pilih satu kelompok koleksi dan lewati ruang lain agar ada waktu membaca label."
+    }
+  },
+  "galeri-nasional": {
+    "duration": "60–90 menit",
+    "entrance": "Pintu kompleks di Medan Merdeka Timur",
+    "transit": "Koridor Gambir, Medan Merdeka Timur",
+    "route": [
+      "Lihat direktori pameran di pintu kompleks.",
+      "Mulai dari pameran utama yang sesuai dengan tiket.",
+      "Kembali ke halaman untuk melihat deret bangunan sebelum keluar."
+    ],
+    "rules": "Periksa nama gedung pada tiket. Pameran dan kegiatan dapat berlangsung di ruang berbeda.",
+    "faq": {
+      "q": "Apa yang perlu dibawa untuk tiket pelajar?",
+      "a": "Bawa kartu pelajar atau bukti mahasiswa aktif sesuai kategori tiket."
+    }
+  },
+  "lapangan-banteng": {
+    "duration": "30–45 menit",
+    "entrance": "Akses taman dari sisi Katedral",
+    "transit": "Halte Juanda",
+    "route": [
+      "Masuk ke jalur pejalan kaki yang menghadap lapangan.",
+      "Berhenti pada sumbu monumen dan amati patung dari dua sisi.",
+      "Putari tepian lapangan sebelum keluar menuju Katedral."
+    ],
+    "rules": "Pilih jalur pejalan kaki ketika ada kegiatan olahraga. Bawa air untuk bagian lapangan yang terbuka.",
+    "faq": {
+      "q": "Di mana sudut paling jelas untuk foto monumen?",
+      "a": "Mulailah dari ujung sumbu lapangan agar bagian dasar sampai puncak masuk bingkai."
+    }
+  },
+  "pasar-baru": {
+    "duration": "45–75 menit",
+    "entrance": "Gerbang Pasar Baru di sisi Jalan Pos",
+    "transit": "Halte Pasar Baru",
+    "route": [
+      "Lihat tulisan pada gerbang dari trotoar Jalan Pos.",
+      "Telusuri ruas toko tekstil dan amati papan nama ruko lama.",
+      "Putar balik di ruas utama atau singgah makan sebelum kembali ke gerbang."
+    ],
+    "rules": "Periksa harga sebelum memesan makanan dan beri ruang untuk lalu lintas toko.",
+    "faq": {
+      "q": "Cara termudah menemukan titik jemput?",
+      "a": "Gunakan gerbang di Jalan Pos sebagai patokan dan menepi sebelum memesan kendaraan."
+    }
+  },
+  "gedung-kesenian": {
+    "duration": "20–30 menit untuk eksterior",
+    "entrance": "Serambi di Jalan Gedung Kesenian",
+    "transit": "Halte Pasar Baru",
+    "route": [
+      "Amati fasad dari trotoar depan gedung.",
+      "Cari pintu sesuai petunjuk penyelenggara bila memiliki tiket.",
+      "Lanjutkan ke gerbang Pasar Baru melalui penyeberangan di Jalan Pos."
+    ],
+    "rules": "Untuk pertunjukan, beri waktu untuk pemeriksaan tiket sebelum pintu auditorium ditutup.",
+    "faq": {
+      "q": "Apa kegiatan terdekat setelah melihat fasad?",
+      "a": "Susuri koridor Pasar Baru dari gerbang yang menghadap Jalan Pos."
+    }
+  },
+  "taman-suropati": {
+    "duration": "25–40 menit",
+    "entrance": "Jalur taman dari sisi Teuku Umar",
+    "transit": "Jalan Teuku Umar, Menteng",
+    "route": [
+      "Masuk dari sisi Teuku Umar dan pilih arah putaran.",
+      "Berhenti di patung yang memiliki plakat asal karya.",
+      "Selesaikan putaran melalui jalur teduh dan kembali ke titik masuk."
+    ],
+    "rules": "Beri jalan bagi pelari. Gunakan jalur tanpa memotong area tanaman.",
+    "faq": {
+      "q": "Apa kegiatan yang cocok untuk anak?",
+      "a": "Pilih beberapa patung dan ajak mencari bentuk atau bahan yang berbeda."
+    }
+  },
+  "taman-menteng": {
+    "duration": "25–45 menit",
+    "entrance": "Pintu dari HOS Cokroaminoto",
+    "transit": "Jalan HOS Cokroaminoto, Menteng",
+    "route": [
+      "Mulai dari jalur yang menghadap rumah kaca.",
+      "Lanjut melalui tepian lapangan olahraga.",
+      "Keluar lewat sisi yang paling dekat dengan tujuan berikutnya di Menteng."
+    ],
+    "rules": "Jaga jarak dari garis permainan dan gunakan jalur taman untuk mengambil foto.",
+    "faq": {
+      "q": "Bagaimana menggabungkan dua taman Menteng?",
+      "a": "Jadikan Taman Menteng titik untuk melihat rumah kaca dan Taman Suropati untuk putaran melihat patung."
+    }
+  },
+  "taman-ismail-marzuki": {
+    "duration": "45–90 menit di luar pertunjukan",
+    "entrance": "Gerbang kompleks di Cikini Raya",
+    "transit": "Stasiun Cikini atau Jalan Cikini Raya",
+    "route": [
+      "Cari direktori di pintu kompleks.",
+      "Datangi gedung acara atau ruang publik pilihan dari plaza.",
+      "Keluar kembali melalui Cikini Raya untuk melanjutkan perjalanan."
+    ],
+    "rules": "Untuk pertunjukan, simpan nama gedung dan jam masuk bersama tiket.",
+    "faq": {
+      "q": "Apa yang dikunjungi saat tak menonton acara?",
+      "a": "Mulai dari plaza dan pilih ruang publik yang tercantum pada agenda hari itu."
+    }
+  },
+  "tugu-proklamasi": {
+    "duration": "25–40 menit",
+    "entrance": "Gerbang kawasan di Jalan Proklamasi",
+    "transit": "Jalan Proklamasi, Menteng",
+    "route": [
+      "Ikuti jalur dari gerbang ke tengah plaza.",
+      "Baca naskah di antara patung Soekarno dan Hatta.",
+      "Lihat komposisi monumen dari sisi lain dan kembali lewat jalur utama."
+    ],
+    "rules": "Jaga jarak dari patung dan sisakan ruang bagi upacara atau rombongan.",
+    "faq": {
+      "q": "Apa yang perlu dibaca sebelum datang?",
+      "a": "Pilih teks Proklamasi 17 Agustus 1945 agar mudah mengenali naskah pada monumen."
+    }
+  },
+  "museum-joang": {
+    "duration": "45–75 menit",
+    "entrance": "Pintu Gedung Joang 45, Menteng Raya",
+    "transit": "Halte Gedung Joang 45 atau Canesius",
+    "route": [
+      "Kenali prasasti nama gedung dari halaman.",
+      "Mulai dari ruang tentang pergerakan pemuda.",
+      "Lanjutkan ke koleksi kendaraan melalui jalur museum."
+    ],
+    "rules": "Jika datang bersama anak, bagi kunjungan antara ruang sejarah dan kendaraan agar lebih mudah diikuti.",
+    "faq": {
+      "q": "Apakah gedungnya sama dengan Tugu Proklamasi?",
+      "a": "Museum berada di Menteng Raya, sedangkan Tugu Proklamasi berada di Jalan Proklamasi."
+    }
+  },
+  "museum-sumpah-pemuda": {
+    "duration": "45–60 menit",
+    "entrance": "Pintu rumah di Kramat Raya No. 106",
+    "transit": "Halte Pal Putih, Kramat Raya",
+    "route": [
+      "Cari nomor 106 dari trotoar Kramat Raya.",
+      "Baca urutan kongres sebelum melihat benda dan foto tokoh.",
+      "Kembali ke pintu depan untuk meneruskan perjalanan ke Kenari."
+    ],
+    "rules": "Mulai dari konteks tahun 1928 supaya nama organisasi dalam ruang pamer mudah dibedakan.",
+    "faq": {
+      "q": "Bisakah disambung dengan Museum M.H. Thamrin?",
+      "a": "Bisa. Lanjutkan melalui Kramat Raya menuju Kenari II."
+    }
+  },
+  "museum-kebangkitan": {
+    "duration": "60–90 menit",
+    "entrance": "Pintu museum di Abdul Rahman Saleh",
+    "transit": "Koridor Senen",
+    "route": [
+      "Mulai dari bekas ruang pendidikan STOVIA.",
+      "Susuri koridor yang menghadap halaman.",
+      "Akhiri pada ruang gerakan nasional dan hubungkan dengan sejarah Budi Utomo."
+    ],
+    "rules": "Pilih satu sayap ruang dahulu apabila waktu terbatas.",
+    "faq": {
+      "q": "Koleksi apa yang membantu memahami gedung?",
+      "a": "Lihat ruang yang menjelaskan pendidikan dokter dan kehidupan pelajar STOVIA."
+    }
+  },
+  "museum-thamrin": {
+    "duration": "35–60 menit",
+    "entrance": "Pintu halaman di Kenari II",
+    "transit": "Halte Salemba UI atau Stasiun Cikini, lanjut ke Kenari II",
+    "route": [
+      "Cari patung Thamrin sebagai penanda halaman.",
+      "Mulai dari dokumen yang menjelaskan isu kampung Jakarta.",
+      "Kembali melalui Kenari II menuju koridor utama."
+    ],
+    "rules": "Masuk ke gang dengan berjalan kaki bila ruang putar kendaraan terbatas.",
+    "faq": {
+      "q": "Apa fokus utama museum?",
+      "a": "Peran Thamrin dalam politik dan perkembangan kehidupan warga Batavia."
+    }
+  },
+  "museum-tekstil": {
+    "duration": "60–90 menit di luar lokakarya",
+    "entrance": "Pintu museum di KS Tubun",
+    "transit": "Jalan KS Tubun, Tanah Abang",
+    "route": [
+      "Tanyakan jadwal lokakarya di pintu masuk.",
+      "Bandingkan satu kain batik dengan satu kain tenun di ruang koleksi.",
+      "Sisakan waktu untuk sesi membatik bila terdaftar."
+    ],
+    "rules": "Pisahkan waktu melihat pameran dari durasi lokakarya agar kunjungan tidak terburu-buru.",
+    "faq": {
+      "q": "Apa yang perlu diperhatikan pada kain?",
+      "a": "Bandingkan bagaimana motif dibuat dengan pewarnaan atau susunan benang."
+    }
+  },
+  "sarinah": {
+    "duration": "45–75 menit",
+    "entrance": "Pintu utama di Thamrin",
+    "transit": "Koridor Thamrin dan kawasan Bundaran HI",
+    "route": [
+      "Lihat direktori saat masuk.",
+      "Cari relief dan pilih kategori kerajinan yang diminati.",
+      "Keluar ke Thamrin untuk berjalan ke Bundaran HI."
+    ],
+    "rules": "Gunakan direktori agar kunjungan tidak habis berpindah lantai.",
+    "faq": {
+      "q": "Apa pilihan jika hanya punya 30 menit?",
+      "a": "Lihat relief, kemudian kunjungi satu lantai kerajinan."
+    }
+  },
+  "bundaran-hi": {
+    "duration": "20–30 menit",
+    "entrance": "Trotoar sekitar pintu MRT Bundaran HI",
+    "transit": "MRT Bundaran HI",
+    "route": [
+      "Keluar ke trotoar Thamrin.",
+      "Pilih sisi bundaran dengan pandangan ke dua patung.",
+      "Teruskan ke Sarinah di sepanjang koridor Thamrin."
+    ],
+    "rules": "Tetap di trotoar dan jangan masuk ke pulau bundaran atau lajur kendaraan.",
+    "faq": {
+      "q": "Apakah bisa dipadukan dengan Sarinah?",
+      "a": "Bisa. Ikuti trotoar Thamrin ke arah utara dengan menyeberang di jalur resmi."
+    }
+  },
+  "taman-fatahillah": {
+    "duration": "30–45 menit di luar museum",
+    "entrance": "Alun-alun dari arah Stasiun Jakarta Kota",
+    "transit": "KRL Jakarta Kota atau Halte Kota",
+    "route": [
+      "Masuk ke alun-alun dari koridor pejalan kaki.",
+      "Kenali pintu museum di tiga sisi lapangan.",
+      "Tentukan satu museum atau lanjut jalan kaki ke Kali Besar."
+    ],
+    "rules": "Beri ruang bagi pengguna sepeda dan rombongan di tengah lapangan.",
+    "faq": {
+      "q": "Dari mana mulai melihat fasad balai kota?",
+      "a": "Berdiri di sisi utara lapangan agar seluruh bidang utama terlihat."
+    }
+  },
+  "museum-sejarah": {
+    "duration": "60–90 menit",
+    "entrance": "Bekas balai kota di sisi selatan Taman Fatahillah",
+    "transit": "KRL Jakarta Kota atau Halte Kota",
+    "route": [
+      "Lihat susunan fasad dari alun-alun.",
+      "Masuk melalui pintu museum dan ikuti urutan sejarah kota.",
+      "Kembali ke lapangan untuk melanjutkan ke Museum Wayang."
+    ],
+    "rules": "Sediakan waktu tambahan untuk antrean pada akhir pekan.",
+    "faq": {
+      "q": "Apa beda koleksi dengan museum di sebelahnya?",
+      "a": "Museum Sejarah berfokus pada perkembangan Jakarta. Museum Wayang menampilkan seni pertunjukan."
+    }
+  },
+  "museum-wayang": {
+    "duration": "45–75 menit",
+    "entrance": "Pintu di sisi barat Taman Fatahillah",
+    "transit": "KRL Jakarta Kota atau Halte Kota",
+    "route": [
+      "Cari pintu di sisi barat alun-alun.",
+      "Bandingkan wayang kulit dan golek sebelum berpindah ruang.",
+      "Cocokkan agenda pertunjukan sebelum keluar."
+    ],
+    "rules": "Ikuti tanda mengenai lampu kilat. Beberapa boneka lebih mudah diamati dari dekat tanpa memotret.",
+    "faq": {
+      "q": "Bagaimana menyiapkan kunjungan keluarga?",
+      "a": "Pilih satu tokoh wayang dan ajak anak membandingkan bentuknya di dua bahan."
+    }
+  },
+  "museum-senirupa": {
+    "duration": "45–75 menit",
+    "entrance": "Portiko di sisi timur Taman Fatahillah",
+    "transit": "KRL Jakarta Kota atau Halte Kota",
+    "route": [
+      "Lihat deret tiang depan sebelum masuk.",
+      "Pilih ruang seni rupa atau keramik lebih dahulu.",
+      "Akhiri dengan koleksi jenis lain sebelum kembali ke lapangan."
+    ],
+    "rules": "Perhatikan label bahan dan asal benda agar dua kelompok koleksi mudah dibandingkan.",
+    "faq": {
+      "q": "Di mana melihat bentuk gedung paling jelas?",
+      "a": "Dari tepian timur alun-alun, ambil jarak dari tangga portiko."
+    }
+  },
+  "museum-bi": {
+    "duration": "60–90 menit",
+    "entrance": "Pintu Museum BI di Pintu Besar Utara No. 3",
+    "transit": "KRL Jakarta Kota atau Halte Kota",
+    "route": [
+      "Gunakan penyeberangan dari sisi stasiun.",
+      "Lihat pameran tentang gedung dan peran bank sentral.",
+      "Sisakan waktu untuk membaca koleksi uang sebelum kembali ke lobi."
+    ],
+    "rules": "Bawa kartu pelajar atau mahasiswa untuk kategori tiket terkait. Rombongan mendaftar terlebih dahulu.",
+    "faq": {
+      "q": "Museum mana yang menampilkan sejarah uang?",
+      "a": "Museum BI. Museum Bank Mandiri berfokus pada ruang dan perangkat operasional bank."
+    }
+  },
+  "museum-mandiri": {
+    "duration": "45–75 menit",
+    "entrance": "Gedung di Lapangan Stasiun No. 1",
+    "transit": "KRL Jakarta Kota atau Halte Kota",
+    "route": [
+      "Dari stasiun, cari nama museum di muka gedung.",
+      "Mulai dari konter dan ruang pelayanan lama.",
+      "Ikuti jalur menuju mesin pembukuan sebelum keluar."
+    ],
+    "rules": "Jaga jarak dari perlengkapan asli dan ikuti lintasan pameran.",
+    "faq": {
+      "q": "Apakah cocok dipasangkan dengan Museum BI?",
+      "a": "Ya. Keduanya dapat disambung dari kawasan stasiun dan memiliki fokus koleksi berbeda."
+    }
+  },
+  "kali-besar": {
+    "duration": "25–45 menit",
+    "entrance": "Tepian kanal dari sisi Kota Tua",
+    "transit": "KRL Jakarta Kota atau Halte Kota",
+    "route": [
+      "Dari Taman Fatahillah, cari tepian kanal yang terbuka.",
+      "Susuri fasad menuju Toko Merah.",
+      "Lanjut ke Jembatan Kota Intan atau kembali melalui jembatan publik."
+    ],
+    "rules": "Pilih jalur yang terbuka dan hindari berdiri di bibir kanal.",
+    "faq": {
+      "q": "Bisa melihat kanal saat museum tutup?",
+      "a": "Pilih jalur publik tepian kanal untuk perjalanan luar ruang."
+    }
+  },
+  "toko-merah": {
+    "duration": "15–25 menit untuk eksterior",
+    "entrance": "Fasad merah di Kali Besar Barat No. 11",
+    "transit": "KRL Jakarta Kota atau Halte Kota",
+    "route": [
+      "Masuk ke koridor Kali Besar Barat.",
+      "Berhenti di trotoar untuk membandingkan dua pintu utama.",
+      "Lihat keseluruhan fasad dari seberang kanal melalui jembatan publik."
+    ],
+    "rules": "Kelola kunjungan sebagai persinggahan luar ruang dan ikuti layanan yang tertera di pintu.",
+    "faq": {
+      "q": "Apa tujuan berikutnya yang searah?",
+      "a": "Susuri kanal ke utara menuju Jembatan Kota Intan."
+    }
+  },
+  "dharma-bhakti": {
+    "duration": "25–40 menit",
+    "entrance": "Gerbang Jalan Kemenangan III No. 19",
+    "transit": "Halte Glodok",
+    "route": [
+      "Masuk ke Petak Sembilan dari Jalan Pancoran.",
+      "Temukan gerbang vihara dan ikuti jalur pengunjung.",
+      "Lanjutkan ke Gereja Santa Maria de Fatima di jalan yang sama."
+    ],
+    "rules": "Jaga ketenangan dan minta izin sebelum mengambil foto altar atau umat.",
+    "faq": {
+      "q": "Apa nama lain pada peta?",
+      "a": "Jin De Yuan dan Kim Tek Ie merujuk pada vihara di Jalan Kemenangan III."
+    }
+  },
+  "gereja-santa-maria": {
+    "duration": "20–35 menit",
+    "entrance": "Gerbang di Jalan Kemenangan III",
+    "transit": "Halte Glodok",
+    "route": [
+      "Lewati koridor Petak Sembilan menuju gerbang gereja.",
+      "Lihat atap dan pilar dari bagian depan.",
+      "Kembali ke Jalan Pancoran melalui gang yang sama."
+    ],
+    "rules": "Pilih waktu di luar kegiatan ibadah dan jangan menghalangi pejalan kaki di gang.",
+    "faq": {
+      "q": "Apakah gereja berdekatan dengan vihara?",
+      "a": "Keduanya berada di Jalan Kemenangan III. Gunakan nama lengkap masing-masing pada peta."
+    }
+  },
+  "museum-bahari": {
+    "duration": "60–90 menit",
+    "entrance": "Pintu museum di Jalan Pasar Ikan",
+    "transit": "Stasiun Jakarta Kota, lanjut kendaraan ke Pasar Ikan",
+    "route": [
+      "Tunjukkan tujuan Museum Bahari saat turun di Pasar Ikan.",
+      "Lihat gudang dan koleksi kapal dari ruang pengantar.",
+      "Singgah di pelataran Menara Syahbandar sebelum melanjutkan ke pelabuhan."
+    ],
+    "rules": "Beri waktu terpisah jika ingin memasukkan pelabuhan aktif ke rute.",
+    "faq": {
+      "q": "Apakah Museum Bahari berada di dalam pelabuhan?",
+      "a": "Pintu museum ada di Jalan Pasar Ikan. Pelabuhan memiliki akses tersendiri."
+    }
+  },
+  "sunda-kelapa": {
+    "duration": "35–60 menit",
+    "entrance": "Gerbang pelabuhan di Jalan Maritim",
+    "transit": "Kendaraan dari Jakarta Kota atau Pasar Ikan",
+    "route": [
+      "Turun di gerbang dan ikuti petunjuk petugas.",
+      "Lihat kapal kayu dari tepi jalur yang diizinkan.",
+      "Kembali ke gerbang tanpa melintasi area kerja bongkar muat."
+    ],
+    "rules": "Sepatu tertutup membantu di area berdebu. Jauhi tali tambat, tepi dermaga dan kendaraan kerja.",
+    "faq": {
+      "q": "Apakah cocok dijelajahi dengan anak?",
+      "a": "Pegang tangan anak dan tetap pada area yang ditunjukkan petugas."
+    }
+  },
+  "gereja-sion": {
+    "duration": "20–35 menit",
+    "entrance": "Pintu halaman di Pangeran Jayakarta",
+    "transit": "Stasiun Jakarta Kota",
+    "route": [
+      "Dari stasiun, ambil penyeberangan menuju Pangeran Jayakarta.",
+      "Amati dinding dan susunan jendela dari area yang dibuka.",
+      "Kembali ke koridor Kota untuk melanjutkan ke museum bank."
+    ],
+    "rules": "Atur kunjungan di luar ibadah dan minta izin sebelum memotret bagian dalam.",
+    "faq": {
+      "q": "Apa ciri yang membedakan dari Katedral?",
+      "a": "Gereja Sion memiliki dinding tebal dengan gubahan sederhana. Katedral memiliki menara neo-Gotik."
+    }
+  },
+  "jembatan-kota-intan": {
+    "duration": "15–25 menit",
+    "entrance": "Ujung utara Kali Besar Barat",
+    "transit": "Jalan kaki dari Kali Besar",
+    "route": [
+      "Susuri jalur kanal menuju rangka kayu.",
+      "Amati bentuk jembatan dari tepi yang terbuka bagi pejalan kaki.",
+      "Kembali ke Kota Tua atau lanjut ke Pasar Ikan dengan kendaraan."
+    ],
+    "rules": "Ikuti pembatas di jembatan dan ambil foto dari jalur tepi kanal.",
+    "faq": {
+      "q": "Apa yang mudah diamati dari tepi kanal?",
+      "a": "Susunan balok dan jarak antara bentang kayu dan permukaan air."
+    }
+  },
+  "menara-syahbandar": {
+    "duration": "20–35 menit",
+    "entrance": "Pelataran di Jalan Pasar Ikan",
+    "transit": "Kendaraan dari Jakarta Kota ke Pasar Ikan",
+    "route": [
+      "Cari pelataran di sisi Museum Bahari.",
+      "Lihat menara dari depan dan perhatikan arah bukaan di puncak.",
+      "Bandingkan bentuk menara dengan gudang lalu kembali ke Jalan Pasar Ikan."
+    ],
+    "rules": "Ikuti petunjuk petugas tentang akses tangga dan beri ruang di pelataran.",
+    "faq": {
+      "q": "Bagaimana memasukkannya ke kunjungan Museum Bahari?",
+      "a": "Jadikan pelataran sebagai persinggahan setelah melihat gudang dan koleksi kapal."
+    }
+  },
+  "candra-naya": {
+    "duration": "25–45 menit",
+    "entrance": "Kompleks Green Central City di Gajah Mada",
+    "transit": "Halte Glodok, lanjut ke Gajah Mada",
+    "route": [
+      "Cari pintu kompleks di Gajah Mada.",
+      "Tanyakan akses halaman dan lihat serambi dari area yang terbuka.",
+      "Keluar ke Gajah Mada lalu lanjutkan ke Pancoran."
+    ],
+    "rules": "Hormati kegiatan kompleks dan ikuti arahan petugas tentang ruang yang dapat dimasuki.",
+    "faq": {
+      "q": "Apa pembeda utama dari bangunan sekitar?",
+      "a": "Halaman dan kisi rumah lama berada di tengah menara modern."
+    }
+  },
+  "petak-enam": {
+    "duration": "40–70 menit",
+    "entrance": "Papan Petak Enam di Pancoran No. 43",
+    "transit": "Halte Glodok",
+    "route": [
+      "Cari papan masuk dari trotoar Pancoran.",
+      "Kelilingi lorong kedai sebelum memilih hidangan.",
+      "Keluar melalui Pancoran untuk melanjutkan ke Petak Sembilan."
+    ],
+    "rules": "Lihat menu dan jam kedai yang dipilih, terutama jika datang lebih pagi.",
+    "faq": {
+      "q": "Bisa berkunjung tanpa memesan paket tur?",
+      "a": "Datang melalui pintu di Pancoran dan pesan langsung di kedai pilihan."
+    }
+  },
+  "stasiun-jakarta-kota": {
+    "duration": "20–30 menit untuk melihat gedung",
+    "entrance": "Pintu publik Stasiun Jakarta Kota",
+    "transit": "KRL Jakarta Kota atau Halte Kota",
+    "route": [
+      "Baca papan nama stasiun dari area depan.",
+      "Amati bukaan besar dan aula tanpa menghalangi penumpang.",
+      "Keluar ke Pintu Besar Utara untuk menuju museum bank."
+    ],
+    "rules": "Gunakan kartu perjalanan untuk akses peron dan hindari berhenti di gerbang penumpang.",
+    "faq": {
+      "q": "Apakah nama Beos dan Jakarta Kota merujuk tempat yang sama?",
+      "a": "Beos adalah sebutan yang dikenal untuk stasiun ini."
+    }
+  },
+  "masjid-luar-batang": {
+    "duration": "25–40 menit",
+    "entrance": "Gerbang masjid di Kampung Luar Batang",
+    "transit": "Kendaraan dari Pasar Ikan",
+    "route": [
+      "Masuk ke kampung melalui Jalan Luar Batang V.",
+      "Lihat gerbang dan halaman dari bagian yang terbuka.",
+      "Kembali ke titik jemput di jalan yang tidak menutup akses warga."
+    ],
+    "rules": "Kenakan pakaian sopan dan ikuti jalur jamaah. Minta izin sebelum memotret ruang ziarah.",
+    "faq": {
+      "q": "Apakah satu pintu dengan Pelabuhan Sunda Kelapa?",
+      "a": "Tidak. Gunakan pin Masjid Luar Batang untuk masuk melalui kampung."
+    }
+  },
+  "pantjoran-tea-house": {
+    "duration": "30–60 menit",
+    "entrance": "Bangunan sudut Pancoran No. 4–6",
+    "transit": "Halte Glodok",
+    "route": [
+      "Lihat fasad sudut dari trotoar Pancoran.",
+      "Pilih teh atau lihat bagian kedai dari ruang tamu.",
+      "Lanjut berjalan menuju Petak Enam atau Petak Sembilan."
+    ],
+    "rules": "Kelola waktu singgah sesuai pesanan dan jangan berhenti di jalur taktil untuk mengambil foto.",
+    "faq": {
+      "q": "Apa beda dengan Pantjoran PIK?",
+      "a": "Kedai ini ada di Jalan Pancoran, Glodok. Gunakan alamat Pancoran No. 4–6."
+    }
+  }
+}
