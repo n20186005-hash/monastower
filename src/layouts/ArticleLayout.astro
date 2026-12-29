@@ -9,6 +9,7 @@ interface Faq {
 }
 
 interface Props {
+  guide?: boolean;
   title: string;
   description: string;
   faqs?: Faq[];
@@ -20,7 +21,7 @@ interface Props {
   useDefaultImage?: boolean;
 }
 
-const { title, description, faqs = [], navLabel, canonical, image, imageAlt = "Monumen Nasional (Monas) menjulang di langit Jakarta", useDefaultImage = true } = Astro.props;
+const { guide = false, title, description, faqs = [], navLabel, canonical, image, imageAlt = "Monumen Nasional (Monas) menjulang di langit Jakarta", useDefaultImage = true } = Astro.props;
 const crumbLabel = navLabel ?? title;
 const hasFaqs = faqs.length > 0;
 const pageTitle = withSiteName(title);
@@ -111,6 +112,7 @@ const faqLd = hasFaqs
     {breadcrumbLd && <script is:inline type="application/ld+json" set:html={JSON.stringify(breadcrumbLd)}></script>}
     {faqLd && <script is:inline type="application/ld+json" set:html={JSON.stringify(faqLd)}></script>}
 
+    {guide ? <link rel="alternate" hreflang="id" href={canonicalUrl} /> : <>
     <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-HXM22WWPKP"></script>
     <script is:inline>
       const w = /** @type {any} */ (window);
@@ -119,6 +121,7 @@ const faqLd = hasFaqs
       gtag('js', new Date());
       gtag('config', 'G-HXM22WWPKP');
     </script>
+    </>}
   </head>
   <body class="bg-[var(--cream)] text-[var(--forest)] antialiased">
     <header class="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-[color:rgba(15,38,32,.88)] text-white backdrop-blur-xl">

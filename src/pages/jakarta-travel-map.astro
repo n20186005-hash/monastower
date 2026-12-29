@@ -1,0 +1,106 @@
+---
+import '../styles/journey.css';
+import ArticleLayout from '../layouts/ArticleLayout.astro';
+import attractions from '../data/attractions.json';
+import { hills } from '../data/puncak';
+const title = 'Peta Wisata dari Monas Jakarta: 5 Rute Pilihan';
+const description = 'Pilih satu dari lima rute dari Monas ke museum, taman, Sunda Kelapa, Kota Tua atau Puncak. Bandingkan jarak, waktu pulang dan akses tiap tempat.';
+const stop = (slug:string, leg:string, visit:string) => ({
+  name:attractions.find(a=>a.slug===slug)!.name, href:'/sekitar/'+slug+'/',leg,visit
+});
+const routes = [
+  {id:'budaya', name:'Budaya', color:'#a52b36', area:'Gedung Gajah hingga Katedral', time:'4–6 jam',
+   intro:'Untuk pencinta sejarah yang ingin membandingkan koleksi arkeologi dengan dua rumah ibadah di seberang Jalan Katedral. Dahulukan sesi museum yang tersedia.',
+   stops:[
+     stop('museum-nasional','Dari kawasan Monas ke sisi barat di Medan Merdeka Barat, jalan 1–2 km · 20–35 menit lewat penyeberangan resmi.','Pagi · 75–100 menit. Cari arca di halaman sebelum ke galeri. Periksa sesi dan tiket museum untuk tanggal pilihan.'),
+     stop('istiqlal','Taksi memutari sisi utara Merdeka, 2–4 km · 15–35 menit.','Menjelang siang · 30–45 menit. Tanyakan jadwal tur tamu sebelum masuk. Saat salat, amati kubah dari luar.'),
+     stop('katedral','Jalan lewat penyeberangan Jalan Katedral, 200–500 m · 5–15 menit.','Siang · 20–40 menit. Cari detail menara kembar dari halaman bila diizinkan. Ikuti arahan petugas saat misa.')],
+   end:'Tidak perlu mengandalkan akses terowongan. Cek jadwal ibadah kedua tempat dan sisakan 15–35 menit naik taksi ke Monas setelah makan.',
+   url:'https://www.museumnasional.or.id/', label:'Agenda Museum Nasional'},
+  {id:'taman',name:'Ekologi',color:'#126241',area:'Tiga ruang hijau kota',time:'3–5 jam',
+   intro:'Untuk pejalan pagi yang ingin membandingkan tepian air, taman dengan rumah kaca dan naungan pohon besar. Pilih pagi hari kerja agar lebih mudah mendengar burung.',
+   stops:[
+     stop('lapangan-banteng','Dari Monas ke timur laut dengan mobil, 2–3 km · 10–25 menit.','Pagi · 35–50 menit. Mulai dari tepian kolam yang terbuka untuk umum. Periksa akses bila ada acara.'),
+     stop('taman-menteng','Taksi ke selatan lewat kawasan Menteng, sekitar 4–6 km · 20–45 menit.','Pertengahan pagi · 30–45 menit. Cari pantulan pohon di kaca dari jalur umum. Masuk rumah kaca bergantung pada kegiatan.'),
+     stop('taman-suropati','Jalan ke arah Jalan Imam Bonjol melalui trotoar dan penyeberangan, 0,8–1,3 km · 15–25 menit.','Sebelum terik · 30–45 menit. Duduk di bawah tajuk pohon dan dengarkan suara burung. Pilih bangku di jalur yang dibuka.')],
+   end:'Untuk jalan santai, gunakan akses taman umum tanpa memesan kegiatan. Bila turun hujan lebat, akhiri di Menteng dan pulang dengan taksi sekitar 20–45 menit.',
+   url:'https://www.jakarta.go.id/index.php/page/taman-untuk-joging-di-jakarta',label:'Panduan taman DKI Jakarta'},
+  {id:'laut',name:'Pesisir',color:'#11578b',area:'Gudang rempah dan pelabuhan',time:'4–6 jam',
+   intro:'Untuk penggemar kapal dan fotografi. Di pesisir utara ini Anda melihat kegiatan pelabuhan, bukan pantai untuk berenang. Mulai di Pasar Ikan sebelum panas.',
+   stops:[
+     stop('menara-syahbandar','Mobil dari Monas lewat Kota Tua ke Pasar Ikan, sekitar 7–10 km · 30–65 menit.','Pagi · 15–25 menit. Amati bekas menara pengawas dari jalan umum. Tanyakan status dan tiket sebelum memasuki kompleks.'),
+     stop('museum-bahari','Jalan menyusuri Jalan Pasar Ikan sekitar 100–350 m · 5–10 menit.','Pagi · 60–90 menit. Cocokkan bentuk perahu koleksi dengan kapal yang akan dilihat di dermaga. Cek hari buka dan loket lebih dulu.'),
+     stop('sunda-kelapa','Pesan mobil ke gerbang pengunjung melalui jalan umum, sekitar 1–3 km · 10–30 menit.','Menjelang siang · 30–45 menit. Tanyakan izin, biaya dan batas foto di gerbang. Hindari lintasan truk dan tali tambat.')],
+   end:'Jangan memesan perahu hanya untuk melihat kapal. Jika akses dermaga dibatasi, tambah waktu di museum. Sisihkan 40–80 menit berkendara pulang setelah makan.',
+   url:'https://utara.jakarta.go.id/berita/749-destinasi-wisata-sunda-kelapa-jakarta-utara-yang-wajib-dikunjungi-mengenal-pesona-wisata-bahari-dan-sejarah',label:'Panduan pesisir Jakarta Utara'},
+  {id:'anak',name:'Keluarga',color:'#674499',area:'Cerita wayang di Kota Tua',time:'4–6 jam',
+   intro:'Untuk anak yang senang mencari tokoh cerita. Gunakan satu lapangan sebagai titik temu dan pilih satu museum saja bila anak mulai lelah.',
+   stops:[
+     stop('taman-fatahillah','Dari Monas naik taksi ke Juanda, KRL arah Jakarta Kota lalu jalan 500–800 m ke utara. Total sekitar 6–8 km · 40–75 menit termasuk menunggu.','Pagi · 20–30 menit. Tentukan tempat bertemu di tepi alun-alun. Akses ruang publik bisa berubah saat acara.'),
+     stop('museum-wayang','Jalan ke sisi barat lapangan, sekitar 100–200 m · 3–8 menit.','Pagi · 45–60 menit. Pilih satu tokoh dan bandingkan bentuk wajahnya. Cek tiket dan agenda terpisah bila ingin menonton pertunjukan.'),
+     stop('museum-sejarah','Susuri tepi lapangan ke sisi selatan, sekitar 150–300 m · 5–10 menit.','Siang · 45–60 menit. Cari jejak balai kota lama. Konfirmasi tiket museum ini sendiri sebelum mengantre.')],
+   end:'Periksa hari buka kedua museum sebelum membeli tiket kereta. Setelah istirahat, kembali lewat Jakarta Kota dan Juanda dengan alokasi 45–80 menit ke Monas.',
+   url:'https://commuterline.id/',label:'Jadwal KAI Commuter'},
+  {id:'desa',name:'Perdesaan',color:'#914509',area:'Kebun teh dan telaga di Puncak',time:'9–12 jam atau lebih',
+   intro:'Untuk pencinta lanskap kebun yang punya satu hari penuh di luar Jakarta. Berangkat pagi sekali pada hari kerja dengan mobil pulang pergi. Sepakati waktu tunggu, tol dan parkir dengan pengemudi.',
+   stops:hills.map(p=>({...p,href:'/puncak/'+p.slug+'/'})),
+   end:'Bawa bekal dan sisihkan 2–4 jam dari telaga ke Monas lewat Ciawi. Periksa aturan ganjil genap dan arus satu arah sebelum berangkat. Bila arus tersendat, cukup kunjungi kebun. Hindari jadwal penerbangan pada malam yang sama.',
+   url:'https://korlantas.polri.go.id/',label:'Berita lalu lintas Korlantas Polri'}
+];
+const faqs=[
+ {q:'Apakah tiga jam cukup dari Monas?',a:'Pilih Museum Nasional saja dan kembali lewat Medan Merdeka Barat. Bila ingin naik ke puncak Monas, pisahkan waktu antre lift dari anggaran tiga jam itu.'},
+ {q:'Bisakah ke Kota Tua tanpa mobil pribadi?',a:'Ya. Mulai perjalanan KRL dari Juanda ke Jakarta Kota. Simpan tenaga untuk jalan kaki dari stasiun ke lapangan dan kembali lagi.'},
+ {q:'Mana yang cocok untuk anak saat hujan?',a:'Pilih satu museum di Taman Fatahillah jika sudah berada di Kota Tua. Bila masih di Monas, Museum Nasional lebih dekat. Pastikan museum buka sebelum meninggalkan tempat berteduh.'},
+ {q:'Bisa menggabungkan Sunda Kelapa dan Puncak?',a:'Pisahkan harinya. Pelabuhan berada di utara, sedangkan jalur kebun teh keluar kota ke tenggara. Waktu turun dari Puncak sulit dipastikan saat lalu lintas diatur satu arah.'}
+];
+---
+<ArticleLayout guide title={title} description={description} navLabel="Peta wisata" faqs={faqs} useDefaultImage={false}>
+<div class="journey">
+  <p class="eyebrow">Jakarta · 15 persinggahan</p>
+  <h1>{title}</h1>
+  <p>Pilih satu rute sesuai waktu pulang Anda. Tetap di pusat untuk museum dan rumah ibadah atau ikuti taman ke selatan. Ke utara, pilih kapal di Sunda Kelapa atau wayang di Kota Tua. Untuk kebun teh Puncak, kosongkan satu hari penuh.</p>
+  <div class="atlas">
+    <svg viewBox="0 0 280 410" role="img" aria-labelledby="maptitle mapdesc" xmlns="http://www.w3.org/2000/svg">
+      <title id="maptitle">Lima rute dari Monas</title>
+      <desc id="mapdesc">Kota Tua dan pelabuhan di barat laut, museum di barat, Istiqlal dan Banteng di timur laut, Menteng di selatan dan Puncak jauh di tenggara.</desc>
+      <rect width="280" height="410" rx="20" fill="#fffaf0"/>
+      <path fill="#c7e5ec" d="M0 20Q0 0 20 0H260Q280 0 280 20V51Q220 30 170 50T60 43L0 51Z"/>
+      <path d="M14 25q8 -6 16 0t16 0m-24 8q8 -6 16 0t16 0" stroke="#44859c" fill="none"/>
+      <path d="M10 377L65 318L106 357L152 309L240 381Z" fill="#e4ead1"/>
+      <g fill="none" stroke-width="3" stroke-dasharray="6 5" stroke-linecap="round">
+        {['M131 205L38 205Q67 138 174 138H235','M144 212L244 181Q231 264 154 270L172 307','M126 190Q8 137 25 54','M135 187Q123 126 76 104','M151 220Q276 272 245 367'].map((d,i)=><path d={d} stroke={routes[i].color}/>)}
+      </g>
+      <g fill="#19382f" font-size="14" font-weight="650">
+        <text x="109" y="27">Teluk Jakarta</text><text x="243" y="28">↑ U</text>
+        {[[25,54,38,71,'3 Sunda Kelapa'],[76,104,86,99,'4 Kota Tua'],[38,205,12,230,'1 Museum'],[174,138,154,128,'Istiqlal'],[235,138,199,160,'Katedral'],[244,181,149,180,'2 Banteng'],[154,270,49,274,'Menteng'],[172,307,68,312,'Suropati'],[245,367,112,389,'5 Puncak · Bogor']].map(([cx,cy,x,y,t])=><g><circle cx={Number(cx)} cy={Number(cy)} r="4"/><text x={x} y={y}>{t}</text></g>)}
+        <path d="M129 199L134 166H140L144 199H153L146 207H127L120 199Z" fill="#19382f"/>
+        <path d="M136 164Q123 158 138 145Q137 151 143 155Q146 163 136 164" fill="#d49020"/>
+        <text x="114" y="240">Monas</text>
+      </g>
+    </svg>
+    <nav aria-label="Pilih rute">
+      <p>Sketsa arah dari Monas, tanpa skala. Pilih warna atau nomor untuk melihat urutan lengkap.</p>
+      {routes.map((r,i)=><a href={'#'+r.id} style={'--route:'+r.color}>{i+1} · {r.name} · {r.time}</a>)}
+    </nav>
+  </div>
+  <p>Hitungan pulang pergi dimulai di luar pagar Monas dan mencakup jeda. Jarak mengikuti perkiraan jalur perjalanan. Periksa pintu yang aktif dan kondisi jalan sebelum memilih titik jemput.</p>
+  <a href="https://maps.app.goo.gl/FG34Yr9Wqe4JmQ7FA">Lihat Monas di Google Maps ↗</a>
+  {routes.map((r,i)=><section id={r.id} style={'--route:'+r.color}>
+    <h2>{i+1} · {r.name} — {r.area}</h2>
+    <strong>{r.time} dari Monas dan kembali</strong>
+    <p>{r.intro}</p>
+    <ol>{r.stops.map((s,j)=><li>
+      <a href={s.href}>{j+1}. {s.name} →</a>
+      <p>{s.leg}</p><p>{s.visit}</p>
+    </li>)}</ol>
+    <p>{r.end}</p><a href={r.url}>{r.label} ↗</a>
+  </section>)}
+  <h2>Bekal sebelum berangkat</h2>
+  <p>Pada musim hujan, dahulukan kegiatan luar ruang pada pagi yang cerah. Saat kemarau, bawa air dan jeda di tempat teduh. Cek sesi museum begitu tanggal pasti dan periksa lagi sehari sebelumnya, terutama untuk rombongan.</p>
+  <p>Wisatawan asing perlu mengecek syarat visa sesuai paspor. Simpan salinan identitas, polis dan rencana perjalanan secara luring. Siapkan kartu uang elektronik untuk KRL, kartu bank untuk tempat yang menerimanya dan rupiah kecil untuk parkir.</p>
+  <p>Unduh peta sebelum naik ke Puncak. Siapkan data seluler dan adaptor tipe C atau F bila perlu. Jaga tas di keramaian, minta izin sebelum memotret orang dan periksa biaya layanan pada struk sebelum memberi tip. Di DKI Jakarta hubungi 112 untuk keadaan darurat.</p>
+  <a href="https://js112-bpbd.jakarta.go.id/web/">Jakarta Siaga 112 ↗</a>
+  <a href="/transportasi/">Transportasi menuju Monas</a>
+  <a href="/sekitar/">Direktori tempat sekitar Monas</a>
+</div>
+</ArticleLayout>

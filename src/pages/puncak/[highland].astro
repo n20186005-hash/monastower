@@ -1,0 +1,28 @@
+---
+import '../../styles/journey.css';
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import { hills } from '../../data/puncak';
+export function getStaticPaths() {
+  return hills.map(place => ({params: {highland: place.slug}, props: {place}}))
+}
+const {place} = Astro.props;
+---
+<ArticleLayout guide title={place.name + ' dari Monas Jakarta'} description={place.description} navLabel="Puncak" useDefaultImage={false}>
+  <div class="journey">
+    <p class="eyebrow">Cisarua · Jawa Barat</p>
+    <h1>{place.name}</h1>
+    <p>{place.address}</p>
+    <a href={'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(place.address)}>Cari lokasi di Google Maps ↗</a>
+    <h2>Perjalanan ke lokasi</h2>
+    <p>{place.leg}</p>
+    <h2>Waktu dan akses</h2>
+    <p>{place.visit}</p>
+    <p>{place.detail}</p>
+    <h2>Sebelum beranjak</h2>
+    <p>{place.tip}</p>
+    <a href={place.source}>{place.label} ↗</a>
+    <h2>Urutan singgah di Puncak</h2>
+    {hills.map(p => p.slug === place.slug ? <p aria-current="page">{p.name}</p> : <a href={'/puncak/'+p.slug+'/'}>{p.name}</a>)}
+    <a href="/jakarta-travel-map/#desa">Kembali ke rute perdesaan dari Monas</a>
+  </div>
+</ArticleLayout>
